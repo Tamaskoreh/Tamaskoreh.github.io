@@ -16,12 +16,14 @@ Ca s-o vezi local: `python3 -m http.server` în folderul ăsta, apoi deschizi ht
 - Numărul 212 e cel cu care apare în clasamentul U15 de pe cronometraj.ro (locul 3).
 - Dacă tricoul tricolor de pe podiumul de la velodrom e de campion național, merită spus pe pagină.
 
-Toată pagina e scrisă la persoana întâi, cu vocea lui Tamás, pentru sponsori. Secțiunea „Firma ta, pe tricoul meu” scrie live numele firmei pe pieptul tricoului.
+Din 15 nov 2026 pagina are structura site-ului lui Lando Norris: loader verde-lime, portret decupat pe hârtie, semnătură care se scrie singură, manifest, colaj care se albește la scroll, „Pe șosea / Pe pistă”, podiumurile ca hall of fame, apoi donația și partenerii. Semnătura din pagină e desenată de mine, provizoriu: ideal Tamás se semnează pe hârtie și o vectorizăm. GSAP + Lenis sunt locale, în `assets/js`.
+
+Toată pagina e scrisă la persoana întâi, cu vocea lui Tamás, pentru sponsori. Secțiunea „Parteneri & firme” scrie live numele firmei pe pieptul tricoului.
 
 ## Plata
 
 Totul se schimbă din `CONFIG`, la începutul lui `app.js`:
-- Cât timp nu e pus niciun link de plată, butonul deschide datele pentru transfer bancar.
+- `payLink`: linkul de Ko-fi. Cât timp nu e pus niciun link de plată, butonul deschide datele pentru transfer bancar.
 - `bank`: titularul contului, IBAN-ul și banca.
 - `sponsorEmail`: adresa pe care scriu firmele care vor să-l sponsorizeze.
 

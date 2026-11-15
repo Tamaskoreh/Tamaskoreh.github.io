@@ -6,161 +6,225 @@
 <title>Tamás Koréh · ciclism U15</title>
 <meta name="description" content="Sunt Tamás Koréh, ciclist U15: șosea, MTB, pistă. Caut firme care să vină cu mine la start.">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#d2ff00">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%23d2ff00%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2248%22 text-anchor=%22middle%22%3ETK%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="preload" href="assets/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero-cut.webp" as="image">
+<link rel="stylesheet" href="style.css?v=20">
 </head>
 <body class="loading">
 <script>document.body.classList.add('js')</script>
 
 <div class="loader" id="loader" aria-hidden="true">
-  <div class="ld-num">212</div>
-  <div class="ld-clock" id="ld-clock">00:00.0</div>
-  <div class="ld-bar"><i id="ld-bar"></i></div>
+  <svg class="ld-mark" viewBox="0 0 120 80"><use href="#tk"/></svg>
+  <p class="ld-line"><span data-i18n="loading">Încarc sezonul</span> <b id="ld-pct">0</b></p>
 </div>
 
-<div class="demo" data-i18n="demo">Demo · texte și sume provizorii</div>
-
 <header class="top">
-  <span class="mark">TK<b>212</b></span>
-  <a class="for-co" href="#sponsori" data-i18n="forCo">Pentru firme</a>
-  <nav class="langs" aria-label="Limba">
-    <button data-lang="ro" aria-pressed="true">RO</button>
-    <button data-lang="hu" aria-pressed="false">HU</button>
-    <button data-lang="en" aria-pressed="false">EN</button>
-  </nav>
+  <a class="logo" href="#top" aria-label="Tamás Koréh">
+    <span class="lg-a" data-i18n="first">Tamás</span>
+    <span class="lg-b" data-i18n="last">Koréh</span>
+  </a>
+  <a class="mid-mark" href="#top" aria-hidden="true" tabindex="-1"><svg viewBox="0 0 120 80"><use href="#tk"/></svg></a>
+  <div class="top-r">
+    <a class="btn-lime" href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wheel"/></svg><span data-i18n="topBtn">Susține</span></a>
+    <nav class="langs" aria-label="Limba">
+      <button data-lang="ro" aria-pressed="true">RO</button>
+      <button data-lang="hu" aria-pressed="false">HU</button>
+      <button data-lang="en" aria-pressed="false">EN</button>
+    </nav>
+  </div>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="hero-text">
-      <p class="cat" data-i18n="cat">U15 · șosea · MTB · pistă</p>
-      <h1 class="name"><span data-i18n="first">Tamás</span> <span data-i18n="last">Koréh</span></h1>
-      <p class="lede" data-i18n="lede">Pedalez serios de cinci ani. În decembrie am concurat pe velodrom, în Bulgaria.</p>
-      <p class="ask" data-i18n="ask">Caut firme care să vină cu mine la start.</p>
-    </div>
+<main id="top">
+  <!-- 1 · portrait -->
+  <section class="hero" data-theme="light">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="blob" aria-hidden="true"></div>
+    <img class="hero-cut" src="assets/img/hero-cut.webp" width="1100" height="1425" alt="Tamás înainte de start, cu casca pe cap" data-i18n-alt="heroAlt">
 
-    <figure class="hero-photo">
-      <picture>
-        <source media="(max-width: 760px)" srcset="assets/img/hero-m.webp">
-        <img src="assets/img/hero.webp" width="1235" height="1600" alt="Tamás înainte de start, cu casca pe cap" data-i18n-alt="heroAlt">
-      </picture>
-    </figure>
-
-    <form class="bib" id="bib" aria-labelledby="bib-title">
-      <svg class="pin p1" viewBox="0 0 60 14" aria-hidden="true"><use href="#pin"/></svg>
-      <svg class="pin p2" viewBox="0 0 60 14" aria-hidden="true"><use href="#pin"/></svg>
-      <svg class="pin p3" viewBox="0 0 60 14" aria-hidden="true"><use href="#pin"/></svg>
-      <svg class="pin p4" viewBox="0 0 60 14" aria-hidden="true"><use href="#pin"/></svg>
-
-      <div class="bib-band">
-        <span id="bib-title" data-i18n="season">Sezonul 2027</span>
-        <span>U15</span>
+    <aside class="race-card">
+      <p class="rc-tab" data-i18n="rcTab">Sezonul 2027</p>
+      <div class="rc-body">
+        <svg class="rc-bike" viewBox="0 0 64 34" aria-hidden="true"><use href="#i-bike"/></svg>
+        <p class="rc-cat"><span>U15</span><span>#212</span></p>
+        <p class="rc-sub" data-i18n="cat">Șosea · MTB · Pistă</p>
       </div>
-      <div class="bib-num" aria-hidden="true">212</div>
+    </aside>
 
-      <fieldset class="amounts">
-        <legend class="sr" data-i18n="pick">Alege suma</legend>
-        <label><input type="radio" name="amt" value="50"><span>50</span></label>
-        <label><input type="radio" name="amt" value="100" checked><span>100</span></label>
-        <label><input type="radio" name="amt" value="250"><span>250</span></label>
-        <label><input type="radio" name="amt" value="500"><span>500</span></label>
-      </fieldset>
-      <p class="buys" id="buys" aria-live="polite">= plinul până la cursă</p>
-
-      <label class="other">
-        <span data-i18n="other">Altă sumă</span>
-        <input type="number" id="other" min="10" step="10" inputmode="numeric" placeholder="lei">
-      </label>
-
-      <button type="submit" class="go" id="go">Susține-mă cu 100 lei</button>
-
-      <details class="bank">
-        <summary data-i18n="bank">Sau prin transfer bancar</summary>
-        <dl id="bank-data"></dl>
-      </details>
-
-      <p class="sponsor"><a id="sponsor-link" href="#" data-i18n="sponsor">Firma ta poate sta aici, pe tricou</a></p>
-    </form>
+    <p class="hero-side"><span data-i18n="sideA">Ciclist</span><br><span data-i18n="sideB">din România</span></p>
+    <p class="scroll-cue" aria-hidden="true"><span data-i18n="scroll">Derulează</span><i></i></p>
   </section>
 
-  <section class="kinds">
-    <h2 data-i18n="kindsTitle">Fac de toate</h2>
-    <figure class="k road">
-      <img src="assets/img/road.webp" width="1600" height="1068" loading="lazy" alt="Pluton la o cursă de șosea" data-i18n-alt="roadAlt">
-      <figcaption><b>01</b> <span data-i18n="road">Șosea</span></figcaption>
-    </figure>
-    <figure class="k mtb">
-      <img src="assets/img/mtb.webp" width="1080" height="718" loading="lazy" alt="Coborâre pe pământ la o cursă de MTB" data-i18n-alt="mtbAlt">
-      <figcaption><b>02</b> <span data-i18n="mtb">Munte · MTB</span></figcaption>
-    </figure>
-    <figure class="k track">
-      <img src="assets/img/track.webp" width="800" height="1200" loading="lazy" alt="Tamás în tricoul albastru, pe bicicleta de cursă" data-i18n-alt="trackAlt">
-      <figcaption><b>03</b> <span data-i18n="track">Pistă</span></figcaption>
-    </figure>
-  </section>
-
-  <section class="podiums">
-    <div class="pod-head">
-      <h2 data-i18n="podTitle">Din telefonul lui tata</h2>
-      <p data-i18n="podSub">Podiumurile mele, pe rând.</p>
+  <!-- 2 · message -->
+  <section class="msg" data-theme="dark">
+    <div class="topo" aria-hidden="true"></div>
+    <p class="msg-kicker" data-i18n="msgKicker">Mesaj de la Tamás</p>
+    <div class="sig-wrap">
+      <div class="sig-photo"><img src="assets/img/track.webp" width="800" height="1200" loading="lazy" alt="" ></div>
+      <svg class="sig" viewBox="0 0 600 260" aria-hidden="true"><use href="#sig"/></svg>
     </div>
-    <div class="wall" id="wall"></div>
+    <h1 class="manifesto" data-i18n-html="manifesto">Pedalez <em>serios</em> de cinci ani. Șosea, MTB și pistă. În decembrie am concurat pe <em>velodrom</em>, în Bulgaria. Acum caut firme care să vină cu mine la <em>start</em>.</h1>
   </section>
 
-  <section class="sponsors" id="sponsori">
-    <div class="sp-text">
-      <h2 data-i18n="spTitle">Firma ta, pe tricoul meu</h2>
-      <p class="sp-voice" data-i18n="spWhy">Tricoul meu stă pe podium, în poze și în clasamente.</p>
-      <p class="sp-voice" data-i18n="spFree">Locul de pe piept încă e liber.</p>
+  <!-- 3 · scattered photos, background turns from dark to paper -->
+  <section class="scatter" data-theme="dark">
+    <div class="topo" aria-hidden="true"></div>
+    <figure class="ph a" data-speed="-.08"><figcaption data-i18n="capRoad">Șosea · Linia20</figcaption><img src="assets/img/road.webp" width="1600" height="1068" loading="lazy" alt="Pluton la o cursă de șosea" data-i18n-alt="roadAlt"></figure>
+    <blockquote class="q q1"><p data-i18n-html="q1">Fiecare cursă a mea începe cu <b>o taxă de înscriere</b> și <b>un drum</b>.</p><svg viewBox="0 0 600 260" aria-hidden="true"><use href="#sig"/></svg></blockquote>
+    <figure class="ph b" data-speed=".12"><figcaption data-i18n="capPod1">Podium · pistă</figcaption><img src="assets/img/pod01.webp" width="900" height="675" loading="lazy" alt="Podium" data-i18n-alt="podAlt"></figure>
+    <figure class="ph c" data-speed="-.04"><figcaption data-i18n="capTrack">Pistă</figcaption><img src="assets/img/hero.webp" width="1235" height="1600" loading="lazy" alt="Tamás înainte de start" data-i18n-alt="heroAlt"></figure>
+    <figure class="ph d gray" data-speed=".16"><figcaption data-i18n="capMtb">Munte · MTB</figcaption><img src="assets/img/mtb.webp" width="1080" height="718" loading="lazy" alt="Coborâre pe pământ la o cursă de MTB" data-i18n-alt="mtbAlt"></figure>
+    <figure class="ph e" data-speed=".06"><figcaption data-i18n="capPod2">Podium · Cupa României</figcaption><img src="assets/img/pod04.webp" width="900" height="675" loading="lazy" alt="Podium" data-i18n-alt="podAlt"></figure>
+    <figure class="ph f gray" data-speed="-.1"><figcaption data-i18n="capRoad2">Șosea</figcaption><img src="assets/img/road2.webp" width="1400" height="933" loading="lazy" alt="Pluton la o cursă de șosea" data-i18n-alt="roadAlt"></figure>
+    <blockquote class="q q2"><p data-i18n-html="q2">Tricoul meu stă <b>pe podium</b>, în poze și în clasamente. Locul de pe piept <b>încă e liber</b>.</p><svg viewBox="0 0 600 260" aria-hidden="true"><use href="#sig"/></svg></blockquote>
+    <figure class="ph g" data-speed=".1"><figcaption data-i18n="capPod3">Podium · MTB</figcaption><img src="assets/img/pod12.webp" width="900" height="600" loading="lazy" alt="Podium" data-i18n-alt="podAlt"></figure>
+  </section>
 
+  <!-- 4 · on road / on track -->
+  <section class="split" data-theme="light">
+    <div class="topo" aria-hidden="true"></div>
+    <img class="split-rider" src="assets/img/rider-cut.webp" width="560" height="1100" loading="lazy" alt="">
+    <img class="split-face" src="assets/img/hero-cut.webp" width="1100" height="1425" loading="lazy" alt="">
+    <a class="sp-col" href="#podiumuri">
+      <span class="w"><em data-i18n="onA">Pe</em><b data-i18n="onB">Șosea</b></span>
+      <span class="d" data-i18n="onTxt">Curse de un weekend, cu plutonul, pe toată țara.</span>
+      <i class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></i>
+    </a>
+    <a class="sp-col" href="#podiumuri">
+      <span class="w"><em data-i18n="offA">Pe</em><b data-i18n="offB">Pistă</b></span>
+      <span class="d" data-i18n="offTxt">Velodromul, iarna. Plus MTB când e pământ uscat.</span>
+      <i class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></i>
+    </a>
+  </section>
+
+  <!-- 5 · hall of fame = the podiums -->
+  <section class="hall" id="podiumuri" data-theme="dark">
+    <figure class="hall-cover">
+      <img src="assets/img/pod10.webp" width="405" height="900" loading="lazy" alt="">
+      <img src="assets/img/road.webp" width="1600" height="1068" loading="lazy" alt="">
+    </figure>
+    <div class="hall-head">
+      <h2><b data-i18n="hallA">Podiumuri</b><em data-i18n="hallB">din telefonul lui tata</em></h2>
+      <p data-i18n="hallTxt">Le-a făcut tata, de pe margine, la fiecare cursă. Pe rând, cum au venit.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="hall-end">
+      <svg class="laurel" viewBox="0 0 64 34" aria-hidden="true"><use href="#i-bike"/></svg>
+      <p data-i18n="hallEnd">Vreau să mai adaug câteva în 2027.</p>
+      <a class="btn-lime sm" href="#start"><span data-i18n="hallBtn">Ajută-mă</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- 6 · the "store" = backing the season -->
+  <section class="start" id="start" data-theme="light">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="st-text">
+      <p class="label"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wheel"/></svg><span data-i18n="stLabel">Sezonul 2027</span></p>
+      <h2 class="big" data-i18n-html="stTitle"><b>Pune-mă</b> <em>la</em> <b>start</b></h2>
+      <p class="st-lede" data-i18n="stLede">Banii merg pe taxe de înscriere, drum și piese. Alegi suma, eu îți spun pe ce se duce.</p>
+
+      <form class="give" id="give">
+        <fieldset class="amounts">
+          <legend class="sr" data-i18n="pick">Alege suma</legend>
+          <label><input type="radio" name="amt" value="50"><span>50</span></label>
+          <label><input type="radio" name="amt" value="100" checked><span>100</span></label>
+          <label><input type="radio" name="amt" value="250"><span>250</span></label>
+          <label><input type="radio" name="amt" value="500"><span>500</span></label>
+          <label class="other"><span class="sr" data-i18n="other">Altă sumă</span><input type="number" id="other" min="10" step="10" inputmode="numeric" placeholder="altă sumă"></label>
+        </fieldset>
+        <p class="buys" id="buys" aria-live="polite">= plinul până la cursă</p>
+        <button type="submit" class="btn-lime" id="go"><span>Susține-mă cu 100 lei</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <details class="bank">
+          <summary data-i18n="bank">Sau prin transfer bancar</summary>
+          <dl id="bank-data"></dl>
+        </details>
+      </form>
+    </div>
+
+    <div class="st-media">
+      <figure class="st-main"><img src="assets/img/pod02.webp" width="900" height="675" loading="lazy" alt="Podium" data-i18n-alt="podAlt"></figure>
+      <div class="bibcard" aria-hidden="true">
+        <span class="bc-band"><span data-i18n="rcTab">Sezonul 2027</span><span>U15</span></span>
+        <span class="bc-num">212</span>
+      </div>
+      <figure class="st-small"><img src="assets/img/pod11.webp" width="405" height="900" loading="lazy" alt="Podium" data-i18n-alt="podAlt"></figure>
+    </div>
+  </section>
+
+  <!-- 7 · partners -->
+  <section class="partners" id="sponsori" data-theme="light">
+    <div class="pt-text">
+      <h2 class="big"><b data-i18n="ptA">Parteneri</b><em data-i18n="ptB">&amp; firme</em></h2>
+      <p data-i18n="ptTxt">Firma ta pe pieptul meu, la fiecare start și pe fiecare podium. Scrie numele și vezi cum arată.</p>
       <label class="sp-try">
         <span data-i18n="spType">Scrie numele firmei</span>
         <input id="sp-name" type="text" maxlength="22" autocomplete="organization" placeholder="Firma ta">
       </label>
-      <a class="go sp-go" id="sp-go" href="#" data-i18n="spBtn">Vreau locul ăsta</a>
+      <a class="btn-lime" id="sp-go" href="#"><span data-i18n="spBtn">Vreau locul ăsta</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
 
     <figure class="jersey" aria-hidden="true">
       <svg viewBox="0 0 400 430">
         <defs>
           <clipPath id="body"><path d="M138 28 Q200 58 262 28 L332 52 L394 138 L334 178 L312 152 L314 404 Q200 424 86 404 L88 152 L66 178 L6 138 L68 52 Z"/></clipPath>
+          <pattern id="blobs" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M10 20 q15 -18 30 0 t30 0 M0 60 q20 -14 40 0 t40 0" fill="none" stroke="#d2ff00" stroke-width="7" stroke-linecap="round" opacity=".9"/></pattern>
         </defs>
         <g clip-path="url(#body)">
-          <rect width="400" height="430" fill="var(--blue)"/>
-          <path d="M88 150 L130 404 L86 404 Z M312 150 L270 404 L314 404 Z" fill="var(--blue-deep)"/>
-          <rect x="0" y="118" width="400" height="10" fill="#fff" opacity=".9"/>
-          <path d="M6 138 L66 178 L74 166 L14 126 Z" fill="var(--red)"/>
-          <path d="M394 138 L334 178 L326 166 L386 126 Z" fill="var(--red)"/>
+          <rect width="400" height="430" fill="#1d1f17"/>
+          <rect width="400" height="430" fill="url(#blobs)" opacity=".35"/>
+          <rect x="96" y="148" width="208" height="100" fill="#1d1f17"/>
         </g>
-        <path d="M138 28 Q200 58 262 28 L332 52 L394 138 L334 178 L312 152 L314 404 Q200 424 86 404 L88 152 L66 178 L6 138 L68 52 Z" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="1.5"/>
-        <path d="M138 28 Q200 74 262 28" fill="none" stroke="#fff" stroke-width="5"/>
-        <line x1="200" y1="52" x2="200" y2="404" stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="2 3"/>
-        <rect class="chest-slot" x="112" y="160" width="176" height="74" rx="4"/>
+        <path d="M138 28 Q200 58 262 28 L332 52 L394 138 L334 178 L312 152 L314 404 Q200 424 86 404 L88 152 L66 178 L6 138 L68 52 Z" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1.5"/>
+        <path d="M138 28 Q200 74 262 28" fill="none" stroke="#d2ff00" stroke-width="5"/>
+        <rect class="chest-slot" x="112" y="160" width="176" height="74" rx="2"/>
         <text id="chest" class="chest" x="200" y="210" text-anchor="middle">FIRMA TA</text>
+        <text x="200" y="300" text-anchor="middle" class="jnum">212</text>
       </svg>
     </figure>
   </section>
-
-  <section class="again">
-    <p class="again-line" data-i18n="again">Fiecare cursă a mea începe cu o taxă de înscriere și un drum.</p>
-    <a class="go go-line" href="#bib" data-i18n="againBtn">Pune-mă la start</a>
-  </section>
 </main>
 
-<footer class="foot">
-  <p data-i18n="made">Pagină făcută de fratele meu.</p>
-  <p data-i18n="credit">Fotografii de curse: Linia20 și familia.</p>
+<footer class="foot" data-theme="dark">
+  <div class="topo" aria-hidden="true"></div>
+  <div class="ft-cols">
+    <div>
+      <p class="ft-h" data-i18n="ftPages">Pagina</p>
+      <a href="#top" data-i18n="ftHome">Acasă</a>
+      <a href="#podiumuri" data-i18n="hallA">Podiumuri</a>
+      <a href="#start" data-i18n="topBtn">Susține</a>
+      <a href="#sponsori" data-i18n="ptA">Parteneri</a>
+    </div>
+    <div>
+      <p class="ft-h" data-i18n="ftNote">Notă</p>
+      <p class="demo" data-i18n="demo">Demo · texte și sume provizorii</p>
+    </div>
+  </div>
+  <p class="ft-big" data-i18n-html="ftBig"><b>Mereu</b> <em>la</em><br><b>start</b>.</p>
+  <svg class="ft-sig" viewBox="0 0 600 260" aria-hidden="true"><use href="#sig"/></svg>
+  <div class="ft-base">
+    <span data-i18n="made">Pagină făcută de fratele meu.</span>
+    <span data-i18n="credit">Fotografii de curse: Linia20 și familia.</span>
+  </div>
 </footer>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="pin" viewBox="0 0 60 14">
-    <path d="M7 7 H52 a5 5 0 0 0 0 -0.01" fill="none" stroke="currentColor" stroke-width="1.6"/>
-    <path d="M7 3.2 H50 a3.8 3.8 0 0 1 0 7.6 H12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-    <rect x="1" y="2" width="10" height="10" rx="2.5" fill="currentColor"/>
-    <circle cx="50" cy="7" r="1.4" fill="currentColor"/>
+  <symbol id="tk" viewBox="0 0 120 80">
+    <path d="M10 14 H62 L56 26 H42 L30 70 H16 L28 26 H6 Z" fill="currentColor"/>
+    <path d="M66 14 H80 L74 36 L98 14 H114 L86 40 L104 70 H88 L76 48 L70 54 L66 70 H52 Z" fill="currentColor"/>
   </symbol>
+  <symbol id="sig" viewBox="0 0 600 260">
+    <path pathLength="1" d="M40 74 C120 44 250 30 340 46 M196 40 C180 110 152 182 118 234 C150 172 184 140 206 150 C226 160 200 206 216 206 C236 206 250 160 262 150 C258 176 254 200 270 200 C290 198 300 150 316 146 C312 170 312 196 330 190 C350 184 360 150 380 148 C372 176 366 196 386 192 C410 188 420 140 442 140 C430 162 456 176 446 196 C432 216 402 206 412 190 M298 112 L342 92 M56 244 C220 204 420 192 584 212" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 3.5v6M12 14.5v6M3.5 12h6M14.5 12h6" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 L17 7 M9 7 H17 V15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
+  <symbol id="i-bike" viewBox="0 0 64 34"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="13" cy="22" r="10"/><circle cx="51" cy="22" r="10"/><path d="M13 22 L24 6 H42 L51 22 M24 6 L33 22 H13 M42 6 L33 22 M20 3 H28 M40 3 H46"/></g></symbol>
 </svg>
 
-<script src="app.js?v=7"></script>
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<script src="assets/js/lenis.min.js"></script>
+<script src="app.js?v=20"></script>
 </body>
 </html>
