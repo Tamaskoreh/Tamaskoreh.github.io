@@ -17,23 +17,24 @@ const PODIUMS = [1, 4, 2, 6, 3, 12, 5, 10, 7, 8, 9, 11];
 const T = {
   ro: {
     title: 'Tamás Koréh · ciclism U15',
+    menu: 'Meniu', langL: 'Limba', since: 'U15 · pe bicicletă din 2021', capTrack2: 'Pistă', capPod4: 'Podium · șosea', againBtn: 'Pune-mă la start', trackAlt: 'Tamás în tricoul albastru, pe bicicleta de cursă',
     loading: 'Încarc sezonul',
     first: 'Tamás', last: 'Koréh',
     topBtn: 'Susține',
     rcTab: 'Sezonul 2027', cat: 'Șosea · MTB · Pistă',
     sideA: 'Ciclist', sideB: 'din România', scroll: 'Derulează',
     msgKicker: 'Mesaj de la Tamás',
-    manifesto: 'Pedalez <em>serios</em> de cinci ani. Șosea, MTB și pistă. În decembrie am concurat pe <em>velodrom</em>, în Bulgaria. Acum caut firme care să vină cu mine la <em>start</em>.',
+    manifesto: '<strong>Pedalez</strong> serios de cinci ani. Șosea, MTB și pistă. În decembrie am concurat pe <strong>velodrom</strong>, în Bulgaria. Acum caut firme care să vină cu mine la <strong>start</strong>.',
     capRoad: 'Șosea · Linia20', capPod1: 'Podium · pistă', capTrack: 'Înainte de start', capMtb: 'Munte · MTB',
     capPod2: 'Podium · Cupa României', capRoad2: 'Șosea', capPod3: 'Podium · MTB',
-    q1: 'Fiecare cursă a mea începe cu <b>o taxă de înscriere</b> și <b>un drum</b>.',
-    q2: 'Tricoul meu stă <b>pe podium</b>, în poze și în clasamente. Locul de pe piept <b>încă e liber</b>.',
+    q1: 'Fiecare cursă a mea începe cu <span>o taxă de înscriere</span> și <span>un drum</span>.',
+    q2: 'Tricoul meu stă <span>pe podium</span>, în poze și în clasamente. Locul de pe piept <span>încă e liber</span>.',
     onA: 'Pe', onB: 'Șosea', onTxt: 'Curse de un weekend, cu plutonul, prin toată țara.',
     offA: 'Pe', offB: 'Pistă', offTxt: 'Velodromul, iarna. Și MTB, când e pământul uscat.',
     hallA: 'Podiumuri', hallB: 'din telefonul lui tata',
     hallTxt: 'Le-a făcut tata, de pe margine, la fiecare cursă. Pe rând, cum au venit.',
     hallEnd: 'Vreau să mai adaug câteva în 2027.', hallBtn: 'Ajută-mă', podium: 'Podium',
-    stLabel: 'Sezonul 2027', stTitle: '<b>Pune-mă</b> <em>la</em> <b>start</b>',
+    stLabel: 'Sezonul 2027', stTitle: '<span>Pune-mă</span> <em>la</em> <span>start</span>',
     stLede: 'Banii merg pe taxe de înscriere, drum și piese. Alegi suma, eu îți spun pe ce se duce.',
     pick: 'Alege suma', other: 'Altă sumă', otherPh: 'altă sumă',
     give: n => `Susține-mă cu ${n} lei`,
@@ -48,7 +49,7 @@ const T = {
     spMail: 'Vreau locul de pe tricoul lui Tamás',
     ftPages: 'Pagina', ftHome: 'Acasă', ftNote: 'Notă',
     demo: 'Demo · texte și sume provizorii',
-    ftBig: '<b>Mereu</b> <em>la</em><br><b>start</b>.',
+    ftBig: '<span>Mereu</span> <em>la</em><br><span>start</span>.',
     made: 'Pagină făcută de fratele meu.',
     credit: 'Fotografii de curse: Linia20 și familia.',
     heroAlt: 'Tamás înainte de start, cu casca pe cap',
@@ -56,23 +57,24 @@ const T = {
   },
   hu: {
     title: 'Koréh Tamás · kerékpár U15',
+    menu: 'Menü', langL: 'Nyelv', since: 'U15 · 2021 óta kerékpáron', capTrack2: 'Pálya', capPod4: 'Dobogó · országúti', againBtn: 'Állíts rajthoz', trackAlt: 'Tamás kék mezben, versenykerékpáron',
     loading: 'Töltöm a szezont',
     first: 'Koréh', last: 'Tamás',
     topBtn: 'Támogass',
     rcTab: '2027-es szezon', cat: 'Országúti · MTB · Pálya',
     sideA: 'Kerékpáros', sideB: 'Romániából', scroll: 'Görgess',
     msgKicker: 'Üzenet Tamástól',
-    manifesto: 'Öt éve tekerek <em>komolyan</em>. Országúti, MTB és pálya. Decemberben <em>velodromon</em> versenyeztem, Bulgáriában. Most cégeket keresek, akik velem jönnek a <em>rajthoz</em>.',
+    manifesto: 'Öt éve <strong>tekerek</strong> komolyan. Országúti, MTB és pálya. Decemberben <strong>velodromon</strong> versenyeztem, Bulgáriában. Most cégeket keresek, akik velem jönnek a <strong>rajthoz</strong>.',
     capRoad: 'Országúti · Linia20', capPod1: 'Dobogó · pálya', capTrack: 'Rajt előtt', capMtb: 'Hegyi · MTB',
     capPod2: 'Dobogó · Román Kupa', capRoad2: 'Országúti', capPod3: 'Dobogó · MTB',
-    q1: 'Minden versenyem <b>egy nevezési díjjal</b> és <b>egy úttal</b> kezdődik.',
-    q2: 'A mezem ott van <b>a dobogón</b>, a fotókon és az eredménylistákon. A mellkasomon <b>még szabad a hely</b>.',
+    q1: 'Minden versenyem <span>egy nevezési díjjal</span> és <span>egy úttal</span> kezdődik.',
+    q2: 'A mezem ott van <span>a dobogón</span>, a fotókon és az eredménylistákon. A mellkasomon <span>még szabad a hely</span>.',
     onA: 'Az', onB: 'Úton', onTxt: 'Hétvégi versenyek a mezőnnyel, az egész országban.',
     offA: 'A', offB: 'Pályán', offTxt: 'Télen a velodrom. És MTB, ha száraz a föld.',
     hallA: 'Dobogók', hallB: 'apa telefonjából',
     hallTxt: 'Apa fotózta őket a pálya széléről, minden versenyen. Sorban, ahogy jöttek.',
     hallEnd: '2027-ben szeretnék még néhányat hozzátenni.', hallBtn: 'Segíts', podium: 'Dobogó',
-    stLabel: '2027-es szezon', stTitle: '<b>Állíts</b> <em>a</em> <b>rajthoz</b>',
+    stLabel: '2027-es szezon', stTitle: '<span>Állíts</span> <em>a</em> <span>rajthoz</span>',
     stLede: 'A pénz nevezési díjakra, útra és alkatrészekre megy. Te választod az összeget, én megmondom, mire megy.',
     pick: 'Válassz összeget', other: 'Más összeg', otherPh: 'más összeg',
     give: n => `Támogass ${n} lejjel`,
@@ -87,7 +89,7 @@ const T = {
     spMail: 'Szeretném a helyet Tamás mezén',
     ftPages: 'Oldal', ftHome: 'Kezdőlap', ftNote: 'Megjegyzés',
     demo: 'Demó · a szövegek és összegek ideiglenesek',
-    ftBig: '<b>Mindig</b> <em>a</em><br><b>rajtnál</b>.',
+    ftBig: '<span>Mindig</span> <em>a</em><br><span>rajtnál</span>.',
     made: 'Az oldalt a bátyám készítette.',
     credit: 'Versenyfotók: Linia20 és a család.',
     heroAlt: 'Tamás a rajt előtt, sisakban',
@@ -95,23 +97,24 @@ const T = {
   },
   en: {
     title: 'Tamás Koréh · U15 cycling',
+    menu: 'Menu', langL: 'Language', since: 'U15 · riding since 2021', capTrack2: 'Track', capPod4: 'Podium · road', againBtn: 'Put me on the start line', trackAlt: 'Tamás in the blue jersey, on his race bike',
     loading: 'Loading the season',
     first: 'Tamás', last: 'Koréh',
     topBtn: 'Back me',
     rcTab: '2027 season', cat: 'Road · MTB · Track',
     sideA: 'Cyclist', sideB: 'from Romania', scroll: 'Scroll',
     msgKicker: 'Message from Tamás',
-    manifesto: 'Five years of <em>serious</em> riding. Road, MTB and track. In December I raced on the <em>velodrome</em>, in Bulgaria. Now I’m looking for companies to come with me to the <em>start</em>.',
+    manifesto: 'Five years of <strong>serious</strong> riding. Road, MTB and track. In December I raced on the <strong>velodrome</strong>, in Bulgaria. Now I’m looking for companies to come with me to the <strong>start</strong>.',
     capRoad: 'Road · Linia20', capPod1: 'Podium · track', capTrack: 'Before the start', capMtb: 'Mountain · MTB',
     capPod2: 'Podium · Romanian Cup', capRoad2: 'Road', capPod3: 'Podium · MTB',
-    q1: 'Every race of mine starts with <b>an entry fee</b> and <b>a drive</b>.',
-    q2: 'My jersey is <b>on the podium</b>, in the photos and in the results. The spot on my chest <b>is still free</b>.',
+    q1: 'Every race of mine starts with <span>an entry fee</span> and <span>a drive</span>.',
+    q2: 'My jersey is <span>on the podium</span>, in the photos and in the results. The spot on my chest <span>is still free</span>.',
     onA: 'On', onB: 'Road', onTxt: 'Weekend races with the bunch, all over the country.',
     offA: 'On', offB: 'Track', offTxt: 'The velodrome in winter. And MTB when the dirt is dry.',
     hallA: 'Podiums', hallB: 'from dad’s phone',
     hallTxt: 'Dad took them from the side of the road, at every race. One after another, as they came.',
     hallEnd: 'I want to add a few more in 2027.', hallBtn: 'Help me', podium: 'Podium',
-    stLabel: '2027 season', stTitle: '<b>Put me</b> <em>on the</em> <b>start line</b>',
+    stLabel: '2027 season', stTitle: '<span>Put me</span> <em>on the</em> <span>start line</span>',
     stLede: 'The money goes on entry fees, travel and parts. You pick the amount, I tell you what it pays for.',
     pick: 'Choose an amount', other: 'Other amount', otherPh: 'other amount',
     give: n => `Back me with ${n} lei`,
@@ -126,7 +129,7 @@ const T = {
     spMail: "I want the spot on Tamás's jersey",
     ftPages: 'Pages', ftHome: 'Home', ftNote: 'Note',
     demo: 'Demo · copy and amounts are placeholders',
-    ftBig: '<b>Always</b> <em>at the</em><br><b>start</b>.',
+    ftBig: '<span>Always</span> <em>at the</em><br><span>start</span>.',
     made: 'Page made by my brother.',
     credit: 'Race photos: Linia20 and the family.',
     heroAlt: 'Tamás before the start, helmet on',
@@ -154,12 +157,16 @@ function paint() {
   buys.textContent = '= ' + (t.buys[n] || t.buysOther);
 }
 
-// the hall cards
+// the hall cards: notched frame like Lando's helmet grid
+const frame = '<svg class="FR" viewBox="0 0 407 411" preserveAspectRatio="none" aria-hidden="true"><use href="#frame"/></svg>';
 $('#grid').innerHTML = PODIUMS.map((n, i) =>
-  `<figure class="card"><div class="in"><img src="assets/img/pod${String(n).padStart(2, '0')}.webp" loading="lazy" alt=""></div>` +
+  `<figure class="card">${frame.replace('FR', 'frame')}${frame.replace('FR', 'frame-hi')}` +
+  `<div class="img"><img src="assets/img/pod${String(n).padStart(2, '0')}.webp" loading="lazy" alt=""><i class="reveal"></i></div>` +
   `<figcaption><span class="pl">Podium</span><b>${String(i + 1).padStart(2, '0')}</b></figcaption></figure>`).join('');
 
+let afterLang = null;
 function setLang(l) {
+  clearSplits();
   if (!T[l]) l = 'ro';
   lang = l;
   const t = T[l];
@@ -177,8 +184,7 @@ function setLang(l) {
   bankData();
   paint();
   store('lang', l);
-  if (reManifesto) reManifesto();
-  if (window.ScrollTrigger) ScrollTrigger.refresh();
+  if (afterLang) afterLang();
 }
 
 function bankData() {
@@ -200,10 +206,9 @@ give.addEventListener('submit', e => {
   d.open = true;
   d.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
 });
-
 document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
-// ---------- jersey: the sponsor sees their name on his chest ----------
+// ---------- jersey ----------
 const spName = $('#sp-name'), chestEl = $('#chest'), jersey = $('.jersey');
 function chest() {
   const v = spName.value.trim().toUpperCase();
@@ -221,119 +226,136 @@ function chest() {
   const subj = encodeURIComponent(T[lang].spMail + (v ? ` · ${spName.value.trim()}` : ''));
   $('#sp-go').href = mail ? `mailto:${mail}?subject=${subj}` : '#sponsori';
 }
-spName.addEventListener('input', () => {
-  chest();
-  chestEl.classList.remove('pop'); void chestEl.getBBox(); chestEl.classList.add('pop');
-});
+spName.addEventListener('input', () => { chest(); chestEl.classList.remove('pop'); void chestEl.getBBox(); chestEl.classList.add('pop'); });
 
-// ---------- header colour follows the section under it ----------
-const themed = [...document.querySelectorAll('[data-theme]')];
-function headerTheme() {
-  const y = 40;
-  const s = themed.find(el => { const r = el.getBoundingClientRect(); return r.top <= y && r.bottom > y; });
-  let dark = s && s.dataset.theme === 'dark';
-  if (s && s.classList.contains('scatter')) dark = s.dataset.now !== 'light';
-  document.body.classList.toggle('on-dark', !!dark);
+// ---------- menu ----------
+const ham = $('#ham'), menu = $('#menu');
+let lenis = null;
+function setMenu(open) {
+  document.body.classList.toggle('menu-open', open);
+  ham.setAttribute('aria-expanded', String(open));
+  menu.setAttribute('aria-hidden', String(!open));
+  if (lenis) open ? lenis.stop() : lenis.start();
+}
+ham.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
+addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+// ---------- nav colour follows whatever is under it ----------
+const themed = [...document.querySelectorAll('[data-nav]')];
+function navTheme() {
+  const y = 50;
+  let hit = null;
+  for (const el of themed) { const r = el.getBoundingClientRect(); if (r.top <= y && r.bottom > y) hit = el; }
+  let dark = hit && hit.dataset.nav === 'dark';
+  if (hit && hit.classList.contains('htrack')) dark = !hit.classList.contains('is-light');
+  document.body.classList.toggle('nav-dark', !!dark);
 }
 
 // ---------- motion ----------
+const COLORS = { lime: '#d2ff00', 'lime-off': '#b2c73a' };
+let splits = [];
+// Lando's "high lines": each line is clipped open from the left while a colour bar wipes off to the right
+function clearSplits() {
+  splits.forEach(s => { s.st && s.st.kill(); s.tl && s.tl.kill(); s.split.revert(); });
+  splits = [];
+}
+function highLines() {
+  clearSplits();
+  document.querySelectorAll('[data-high]').forEach(el => {
+    const color = COLORS[el.dataset.high] || COLORS.lime;
+    const split = new SplitText(el, { type: 'lines', linesClass: 'line' });
+    const tl = gsap.timeline({ paused: true });
+    split.lines.forEach((ln, i) => {
+      const bar = document.createElement('i');
+      bar.className = 'hl'; bar.style.background = color;
+      ln.appendChild(bar);
+      gsap.set(ln, { clipPath: 'inset(0 100% 0 0)' });
+      tl.to(ln, { clipPath: 'inset(0 0% 0 0)', duration: .6, ease: 'power2.out' }, i * .15)
+        .to(bar, { scaleX: 0, duration: .6, ease: 'power2.inOut' }, i * .15 + .3);
+    });
+    const inTrack = el.closest('.h-track');
+    const st = ScrollTrigger.create(inTrack && hTween
+      ? { trigger: el, containerAnimation: hTween, start: 'left 85%', once: true, onEnter: () => tl.play() }
+      : { trigger: el, start: 'top 90%', once: true, onEnter: () => tl.play() });
+    splits.push({ split, tl, st });
+  });
+}
+
+let hTween = null;
 function motion() {
-  if (reduce || !window.gsap || !window.ScrollTrigger) { document.body.classList.add('no-motion'); addEventListener('scroll', headerTheme, { passive: true }); headerTheme(); return; }
-  gsap.registerPlugin(ScrollTrigger);
+  if (reduce || !window.gsap || !window.ScrollTrigger) {
+    document.body.classList.add('no-motion');
+    addEventListener('scroll', navTheme, { passive: true });
+    // without motion the horizontal strip just scrolls sideways by hand
+    const sticky = $('.h-sticky'); sticky.style.position = 'relative'; sticky.style.overflowX = 'auto';
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger, SplitText);
 
   if (window.Lenis) {
-    const lenis = new Lenis({ lerp: 0.11 });
+    lenis = new Lenis({ lerp: 0.1 });
     lenis.on('scroll', ScrollTrigger.update);
     gsap.ticker.add(t => lenis.raf(t * 1000));
     gsap.ticker.lagSmoothing(0);
     document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
       const id = a.getAttribute('href'); const el = id.length > 1 && document.querySelector(id);
-      if (el) { e.preventDefault(); lenis.scrollTo(el, { offset: id === '#start' ? 0 : -10 }); }
+      if (el) { e.preventDefault(); lenis.scrollTo(el, { duration: 2, easing: t => (t < .5 ? 16 * t ** 5 : 1 - (-2 * t + 2) ** 5 / 2) }); }
     }));
   }
-  ScrollTrigger.create({ start: 0, end: 'max', onUpdate: headerTheme });
+  ScrollTrigger.create({ start: 0, end: 'max', onUpdate: navTheme });
 
-  // hero: portrait rises in, then sinks a little as you leave
-  gsap.from('.hero-cut', { yPercent: 12, opacity: 0, duration: 1.4, ease: 'expo.out', delay: .9 });
-  gsap.from('.race-card, .hero-side', { y: 30, opacity: 0, duration: .9, ease: 'power3.out', delay: 1.3, stagger: .1 });
-  gsap.to('.hero-cut', { yPercent: 10, scale: .94, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  // hero
+  gsap.from('.hero-cut', { yPercent: 14, opacity: 0, duration: 2, ease: 'expo.out', delay: 1 });
+  gsap.fromTo('.next', { clipPath: 'ellipse(100% 0% at 50% 0)' }, { clipPath: 'ellipse(100% 120% at 50% 0)', duration: 1.5, ease: 'power2.inOut', delay: 1.4 });
+  gsap.to('.hero-cut', { yPercent: 8, scale: .95, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 
-  // the signature writes itself
-  gsap.to('.sig path', { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: '.sig-wrap', start: 'top 80%', end: 'bottom 45%', scrub: 1 } });
-  gsap.from('.sig-photo', { scale: .8, opacity: 0, scrollTrigger: { trigger: '.sig-wrap', start: 'top 85%', end: 'top 40%', scrub: 1 } });
+  // message: signature is written by the scroll, photos cross-fade behind it
+  gsap.to('.sig path', { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: '.msg', start: 'top center', end: 'bottom 80%', scrub: 1 } });
+  const ph = gsap.utils.toArray('.msg-photos img');
+  const pt = gsap.timeline({ scrollTrigger: { trigger: '.msg', start: 'top bottom', end: 'bottom top', scrub: true } });
+  ph.forEach((im, i) => { if (i) pt.to(ph[i - 1], { opacity: 0, duration: 1 }, i).to(im, { opacity: .55, duration: 1 }, i); });
+  gsap.from('.msg-win', { scale: .7, ease: 'none', scrollTrigger: { trigger: '.msg', start: 'top bottom', end: 'center center', scrub: true } });
 
-  // manifesto: words light up one by one, like Lando's statement
-  const man = $('.manifesto');
-  const splitWords = () => {
-    const walk = node => {
-      [...node.childNodes].forEach(n => {
-        if (n.nodeType === 3) {
-          const frag = document.createDocumentFragment();
-          n.textContent.split(/(\s+)/).forEach(w => {
-            if (!w) return;
-            if (/^\s+$/.test(w)) frag.append(w);
-            else { const s = document.createElement('span'); s.className = 'wd'; s.textContent = w; frag.append(s); }
-          });
-          n.replaceWith(frag);
-        } else if (n.nodeType === 1 && n.tagName === 'EM') { n.classList.add('wd'); }
-      });
-    };
-    walk(man);
-  };
-  let manTween;
-  const animateManifesto = () => {
-    if (manTween) { manTween.scrollTrigger && manTween.scrollTrigger.kill(); manTween.kill(); }
-    splitWords();
-    manTween = gsap.fromTo(man.querySelectorAll('.wd'), { opacity: .14 }, { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: man, start: 'top 82%', end: 'bottom 55%', scrub: true } });
-  };
-  animateManifesto();
-  reManifesto = animateManifesto;
+  // horizontal track: section is as tall as the strip is wide
+  const sec = $('.htrack'), track = $('.h-track');
+  const size = () => { sec.style.height = (track.scrollWidth - innerWidth + innerHeight) + 'px'; };
+  size();
+  hTween = gsap.to(track, { x: () => -(track.scrollWidth - innerWidth), ease: 'none', scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 1, invalidateOnRefresh: true, onRefreshInit: size,
+    onUpdate: s => { sec.classList.toggle('is-light', s.progress > .45); } } });
+  gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: true } })
+    .to(sec, { backgroundColor: '#535450', color: '#111112', ease: 'none', duration: .45 })
+    .to(sec, { backgroundColor: '#f4f4ed', ease: 'none', duration: .55 });
+  gsap.utils.toArray('.h-img img').forEach(img => gsap.fromTo(img, { x: '-4rem' }, { x: '0rem', ease: 'none', scrollTrigger: { trigger: img.parentNode, containerAnimation: hTween, start: 'left right', end: 'right left', scrub: true } }));
+  gsap.utils.toArray('.h-quote svg path').forEach(p => gsap.to(p, { strokeDashoffset: 0, duration: 1.2, ease: 'power2.inOut', scrollTrigger: { trigger: p.closest('.h-quote'), containerAnimation: hTween, start: 'left 75%' } }));
 
-  // scatter: the page bleaches from olive to paper while the photos drift at different speeds
-  const sc = $('.scatter');
-  gsap.timeline({ scrollTrigger: { trigger: sc, start: 'top 30%', end: 'bottom bottom', scrub: true, onUpdate: s => { sc.dataset.now = s.progress > .45 ? 'light' : 'dark'; } } })
-    .to(sc, { backgroundColor: '#9a9b90', color: '#111112', duration: .5, ease: 'none' })
-    .to(sc, { backgroundColor: '#f4f4ed', duration: .5, ease: 'none' });
-  if (matchMedia('(min-width: 861px)').matches) {
-    document.querySelectorAll('.ph').forEach(p => {
-      gsap.to(p, { yPercent: parseFloat(p.dataset.speed) * -600, ease: 'none', scrollTrigger: { trigger: sc, start: 'top bottom', end: 'bottom top', scrub: true } });
-    });
-  }
-  document.querySelectorAll('.q svg path').forEach(p => gsap.to(p, { strokeDashoffset: 0, duration: 1.2, ease: 'power2.inOut', scrollTrigger: { trigger: p.closest('.q'), start: 'top 75%' } }));
-  gsap.utils.toArray('.ph img').forEach(img => gsap.from(img, { clipPath: 'inset(100% 0 0 0)', duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: img, start: 'top 92%' } }));
+  // on road / on track, then the photo opens up into the podium wall
+  gsap.from('.otot-rider', { xPercent: -40, ease: 'none', scrollTrigger: { trigger: '.otot', start: 'top bottom', end: 'center center', scrub: true } });
+  gsap.from('.otot-face', { xPercent: 30, ease: 'none', scrollTrigger: { trigger: '.otot', start: 'top bottom', end: 'center center', scrub: true } });
+  gsap.from('.otot-w > *', { yPercent: 100, clipPath: 'inset(0 0 100% 0)', stagger: .08, duration: 1.5, ease: 'power2.inOut', scrollTrigger: { trigger: '.otot', start: 'top 55%' } });
+  gsap.to('.otot-end-img', { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: { trigger: '.otot-end', start: 'top bottom', end: 'bottom bottom', scrub: true } });
+  gsap.fromTo('.otot-end-img img', { scale: 1.3 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '.otot-end', start: 'top bottom', end: 'bottom bottom', scrub: true } });
 
-  // split: the two cut-outs slide in from the edges
-  gsap.from('.split-rider', { xPercent: -40, ease: 'none', scrollTrigger: { trigger: '.split', start: 'top bottom', end: 'center center', scrub: true } });
-  gsap.from('.split-face', { xPercent: 30, ease: 'none', scrollTrigger: { trigger: '.split', start: 'top bottom', end: 'center center', scrub: true } });
-  gsap.from('.sp-col .w > *', { yPercent: 100, opacity: 0, stagger: .08, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: '.split', start: 'top 55%' } });
+  // podium wall
+  ScrollTrigger.batch('.card', { start: 'top 95%', onEnter: els => gsap.from(els, { y: 120, opacity: 0, stagger: .1, duration: 1.5, ease: 'expo.out' }) });
 
-  // hall: cover zooms out, cards rise in
-  gsap.fromTo('.hall-cover img', { scale: 1.25 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '.hall-cover', start: 'top bottom', end: 'bottom top', scrub: true } });
-  ScrollTrigger.batch('.card', { start: 'top 92%', onEnter: els => gsap.from(els, { y: 80, opacity: 0, stagger: .08, duration: 1, ease: 'expo.out' }) });
-
-  // start + partners
-  gsap.from('.bibcard', { rotate: -20, y: 80, opacity: 0, duration: 1.2, ease: 'back.out(1.6)', scrollTrigger: { trigger: '.st-media', start: 'top 70%' } });
-  gsap.from('.st-main, .st-small', { clipPath: 'inset(0 0 100% 0)', duration: 1.2, ease: 'expo.out', stagger: .15, scrollTrigger: { trigger: '.st-media', start: 'top 80%' } });
+  // start + partners + footer
+  gsap.from('.bibcard', { rotate: -22, y: 90, opacity: 0, duration: .9, ease: 'elastic.out(1, 0.75)', scrollTrigger: { trigger: '.st-media', start: 'top 70%' } });
+  gsap.from('.st-main, .st-small', { clipPath: 'ellipse(100% 0% at 50% 0)', duration: 1.5, ease: 'power2.inOut', stagger: .15, scrollTrigger: { trigger: '.st-media', start: 'top 80%' } });
   gsap.from('.jersey', { y: 60, rotate: 4, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.jersey', start: 'top 80%' } });
-  gsap.to('.ft-sig path', { strokeDashoffset: 0, duration: 1.6, ease: 'power2.inOut', scrollTrigger: { trigger: '.foot', start: 'top 40%' } });
+  gsap.from('.ft-glow', { scaleY: 0, ease: 'none', scrollTrigger: { trigger: '.ft-plate', start: 'top 60%', end: 'bottom bottom', scrub: true } });
+  gsap.from('.ft-cut', { yPercent: 30, ease: 'none', scrollTrigger: { trigger: '.ft-plate', start: 'top bottom', end: 'bottom bottom', scrub: true } });
+  gsap.to('.ft-sig path', { strokeDashoffset: 0, duration: 1.6, ease: 'power2.inOut', scrollTrigger: { trigger: '.ft-plate', start: 'top 50%' } });
+
+  document.fonts.ready.then(() => { highLines(); ScrollTrigger.refresh(); });
+  afterLang = () => { highLines(); ScrollTrigger.refresh(); };
 }
 
 // ---------- loader ----------
 (function loader() {
-  const pct = $('#ld-pct');
   if (reduce) { document.body.classList.add('ready', 'no-loader'); document.body.classList.remove('loading'); return; }
-  const imgs = [...document.querySelectorAll('.hero img')];
-  let done = 0, shown = 0, target = 10;
-  const bump = () => { done++; target = Math.round(10 + 90 * done / (imgs.length + 1)); };
-  imgs.forEach(im => (im.complete ? bump() : im.addEventListener('load', bump, { once: true })));
-  let raf;
-  const tick = () => { shown += (target - shown) * .12; pct.textContent = Math.round(shown); raf = requestAnimationFrame(tick); };
-  raf = requestAnimationFrame(tick);
-  const finish = () => {
-    target = 100;
-    setTimeout(() => { cancelAnimationFrame(raf); pct.textContent = '100'; document.body.classList.add('ready'); document.body.classList.remove('loading'); }, 300);
-  };
-  const minTime = new Promise(r => setTimeout(r, 1200));
+  const finish = () => { document.body.classList.add('ready'); document.body.classList.remove('loading'); };
+  const minTime = new Promise(r => setTimeout(r, 1300));
   const loaded = new Promise(r => (document.readyState === 'complete' ? r() : addEventListener('load', r, { once: true })));
   const cap = new Promise(r => setTimeout(r, 4000));
   Promise.race([Promise.all([minTime, loaded]), cap]).then(finish);
@@ -342,4 +364,4 @@ function motion() {
 const q = new URLSearchParams(location.search).get('lang');
 setLang(q || store('lang') || 'ro');
 motion();
-headerTheme();
+navTheme();
