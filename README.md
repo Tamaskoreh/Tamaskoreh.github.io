@@ -13,4 +13,5 @@ Versiunile mai vechi sunt la tagurile `v-lando` și `v-taupe`.
 ## Surse
 
 - Rezultatele din 2026 (Balcanic, European, Pozzolengo): postările Federației Române de Ciclism.
+- Locul 3 la Campionatul Național XCE 2025 (Mediaș, 5 iulie, U15): clasamentul oficial al Federației, `Campionatele-Nationale-de-MTB-XCE-2025-BUN.pdf`.
 - Fotografii: familia, Linia20, Federația Română de Ciclism, Traian Olinici, A Pedal Forward, Performance Training Systems.
