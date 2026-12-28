@@ -3,8 +3,8 @@ const T = {
     title: 'Tamás Koréh, ciclist',
     intro: 'Am 15 ani și concurez la ciclocros și șosea.',
     podH: 'Podiumuri',
-    pods: ['Cupa României la ciclocros, Parcul Pantelimon, București, decembrie 2026, locul 1', 'Campionatul Național de pistă, Plovdiv, octombrie 2025', 'Campionatul Național de pistă, Plovdiv, octombrie 2025', 'Campionatul Național de ciclocros, Florești (Prahova), ianuarie 2025, locul 3', 'Campionatul Național XCE, Mediaș, iulie 2025, locul 3', 'Mediaș XCO & XCE, iulie 2025', 'Campionatul Național de contratimp, Ocna Sibiului, iunie 2025, locul 3', 'Playride Cup, Cupa României la MTB, Cheile Grădiștei, 2025, locul 3', 'Mediaș Bike Marathon, mai 2025, locul 1', 'Criteriul Primăverii, XCO, Florești (Prahova), martie 2025, locul 1', 'Cupa Mării Negre, șosea, Constanța, aprilie 2025, locul 3', 'Cupa României la șosea, Medgidia, aprilie 2025, locul 4', 'Aegyssus XCO, Cupa României la MTB, Tulcea, 2025, locul 4', 'Trofeul Alba Iulia, Cupa României la șosea, 2025, locul 3'],
-    made: 'Pagină făcută de fratele meu.', credit: 'Fotografii: Linia20, Federația Română de Ciclism, Traian Olinici, A Pedal Forward, Performance Training Systems și familia.',
+    pods: ['MTB Academy CX Cup, Cupa României la ciclocros, București, 12 decembrie 2026, locul 1', 'Memorial Viorel Grosu, ciclocros, Zărnești, 22 noiembrie 2026, locul 2', 'Întorsura Buzăului Challenge, MTB, 31 mai 2026, locul 3', 'Cupa Primăverii, șosea, etapa a II-a, București, 29 martie 2026', 'Campionatul Național de pistă, Plovdiv, octombrie 2025', 'Campionatul Național de pistă, Plovdiv, octombrie 2025', 'Campionatul Național de ciclocros, Florești (Prahova), ianuarie 2025, locul 3', 'Campionatul Național XCE, Mediaș, iulie 2025, locul 3', 'Mediaș XCO & XCE, iulie 2025', 'Campionatul Național de contratimp, Ocna Sibiului, iunie 2025, locul 3', 'Playride Cup, Cupa României la MTB, Cheile Grădiștei, 2025, locul 3', 'Mediaș Bike Marathon, mai 2025, locul 1', 'Criteriul Primăverii, XCO, Florești (Prahova), martie 2025, locul 1', 'Cupa Mării Negre, șosea, Constanța, aprilie 2025, locul 3', 'Cupa României la șosea, Medgidia, aprilie 2025, locul 4', 'Aegyssus XCO, Cupa României la MTB, Tulcea, 2025, locul 4', 'Trofeul Alba Iulia, Cupa României la șosea, 2025, locul 3'],
+    made: 'Pagină făcută de fratele meu.', credit: 'Fotografii: Linia20, Road Grand Tour, Dan Mazilu, Federația Română de Ciclism, Traian Olinici, A Pedal Forward, Performance Training Systems și familia.',
     altMe: 'Tamás înainte de start, cu casca pe cap', altRide: 'Tamás pe bicicleta de șosea, în tricou albastru', altDirt: 'Tamás pe o coborâre în pădure',
     name: 'Tamás Koréh',
     story: 'Pedalez serios de cinci ani. În 2026 am făcut peste 15.000 km pe bicicletă și am concurat pentru România.',
@@ -18,13 +18,14 @@ const T = {
     maxH: 'Maxim estimat', max: [['15 s', '925', '16,2', ''], ['30 s', '770', '13,5', ''], ['1 min', '540', '9,5', ''], ['3 min', '400', '7,0', ''], ['5 min', '375', '6,6', ''], ['10 min', '340', '6,0', ''], ['20 min', '320', '5,6', '']],
     autumnH: 'Septembrie și octombrie', autumn: [['15 s', '833', '15,4', '16 sept.'], ['30 s', '612', '11,3', '3 sept.'], ['1 min', '444', '7,9', '7 oct.']],
     power: [['10 s', '928', '17,2', '27 iul.'], ['15 s', '833', '15,4', '16 sept.'], ['30 s', '711', '12,5', '26 dec.'], ['1 min', '473', '8,8', '1 aug.'], ['5 min', '349', '6,5', '20 sept., Brașov'], ['20 min', '307', '5,7', '3 oct.']],
+    academy: 'MTB Academy CX Cup, Cupa României la ciclocros, București, 12 decembrie 2026, locul 1', grosu: 'Memorial Viorel Grosu, ciclocros, Zărnești, 22 noiembrie 2026, locul 2', dorna: 'Vatra Dornei, noiembrie 2026', linia6: 'Linia 20, cursă pe șosea, Brașov – Poiana Brașov, septembrie 2026, locul 6 la Open', italy: 'Cu lotul României, în Italia, iulie 2026', pozzo: 'Sosirea la GP Città di Pozzolengo, Italia, iulie 2026, locul 15 din 102', loamnes: 'Campionatul Național de contratimp, Loamneș (Sibiu), 19 iunie 2026, locul 7', intors: 'Întorsura Buzăului Challenge, MTB, 31 mai 2026, locul 3', wall: 'Road Grand Tour The Wall, Cupa României la șosea, Pucioasa, 23 mai 2026', rain: 'Cupa Primăverii, șosea, etapa a II-a, București, 29 martie 2026', spring: 'Cupa Primăverii, șosea, etapa I, București, 15 martie 2026', rollers: 'Încălzire pe role, Cupa Primăverii, București, 15 martie 2026', training: 'Pe șosea, în tricoul tricolor', track: 'Campionatul Național de pistă, Plovdiv, octombrie 2025', clipsH: 'Clipuri', cxH: 'Ciclocros', roadH: 'Șosea', mtbH: 'MTB și pistă',
   },
   hu: {
     title: 'Koréh Tamás, kerékpáros',
     intro: '15 éves vagyok, cyclocrossban és országúton versenyzem.',
     podH: 'Dobogók',
-    pods: ['Román Kupa, cyclocross, Pantelimon park, Bukarest, 2026. december, 1. hely', 'Országos pályabajnokság, Plovdiv, 2025. október', 'Országos pályabajnokság, Plovdiv, 2025. október', 'Országos cyclocross-bajnokság, Florești (Prahova), 2025. január, 3. hely', 'Országos XCE-bajnokság, Medgyes, 2025. július, 3. hely', 'Mediaș XCO & XCE, Medgyes, 2025. július', 'Országos időfutam-bajnokság, Vízakna, 2025. június, 3. hely', 'Playride Cup, MTB Román Kupa, Cheile Grădiștei, 2025, 3. hely', 'Mediaș Bike Marathon, Medgyes, 2025. május, 1. hely', 'Criteriul Primăverii, XCO, Florești (Prahova), 2025. március, 1. hely', 'Fekete-tenger Kupa, országút, Konstanca, 2025. április, 3. hely', 'Országúti Román Kupa, Medgidia, 2025. április, 4. hely', 'Aegyssus XCO, MTB Román Kupa, Tulcea, 2025, 4. hely', 'Trofeul Alba Iulia, országúti Román Kupa, Gyulafehérvár, 2025, 3. hely'],
-    made: 'Az oldalt a bátyám készítette.', credit: 'Fotók: Linia20, Román Kerékpáros Szövetség, Traian Olinici, A Pedal Forward, Performance Training Systems és a család.',
+    pods: ['MTB Academy CX Cup, cyclocross Román Kupa, Bukarest, 2026. december 12., 1. hely', 'Viorel Grosu-emlékverseny, cyclocross, Zernest, 2026. november 22., 2. hely', 'Întorsura Buzăului Challenge, MTB, Bodzaforduló, 2026. május 31., 3. hely', 'Cupa Primăverii, országút, 2. forduló, Bukarest, 2026. március 29.', 'Országos pályabajnokság, Plovdiv, 2025. október', 'Országos pályabajnokság, Plovdiv, 2025. október', 'Országos cyclocross-bajnokság, Florești (Prahova), 2025. január, 3. hely', 'Országos XCE-bajnokság, Medgyes, 2025. július, 3. hely', 'Mediaș XCO & XCE, Medgyes, 2025. július', 'Országos időfutam-bajnokság, Vízakna, 2025. június, 3. hely', 'Playride Cup, MTB Román Kupa, Cheile Grădiștei, 2025, 3. hely', 'Mediaș Bike Marathon, Medgyes, 2025. május, 1. hely', 'Criteriul Primăverii, XCO, Florești (Prahova), 2025. március, 1. hely', 'Fekete-tenger Kupa, országút, Konstanca, 2025. április, 3. hely', 'Országúti Román Kupa, Medgidia, 2025. április, 4. hely', 'Aegyssus XCO, MTB Román Kupa, Tulcea, 2025, 4. hely', 'Trofeul Alba Iulia, országúti Román Kupa, Gyulafehérvár, 2025, 3. hely'],
+    made: 'Az oldalt a bátyám készítette.', credit: 'Fotók: Linia20, Road Grand Tour, Dan Mazilu, Román Kerékpáros Szövetség, Traian Olinici, A Pedal Forward, Performance Training Systems és a család.',
     altMe: 'Tamás a rajt előtt, sisakban', altRide: 'Tamás országúti kerékpáron, kék mezben', altDirt: 'Tamás egy erdei lejtőn',
     name: 'Koréh Tamás',
     story: 'Öt éve tekerek komolyan. 2026-ban több mint 15 000 km-t bicikliztem, és Románia színeiben versenyeztem.',
@@ -38,13 +39,14 @@ const T = {
     maxH: 'Becsült maximum', max: [['15 mp', '925', '16,2', ''], ['30 mp', '770', '13,5', ''], ['1 perc', '540', '9,5', ''], ['3 perc', '400', '7,0', ''], ['5 perc', '375', '6,6', ''], ['10 perc', '340', '6,0', ''], ['20 perc', '320', '5,6', '']],
     autumnH: 'Szeptember és október', autumn: [['15 mp', '833', '15,4', 'szept. 16.'], ['30 mp', '612', '11,3', 'szept. 3.'], ['1 perc', '444', '7,9', 'okt. 7.']],
     power: [['10 mp', '928', '17,2', 'júl. 27.'], ['15 mp', '833', '15,4', 'szept. 16.'], ['30 mp', '711', '12,5', 'dec. 26.'], ['1 perc', '473', '8,8', 'aug. 1.'], ['5 perc', '349', '6,5', 'szept. 20., Brassó'], ['20 perc', '307', '5,7', 'okt. 3.']],
+    academy: 'MTB Academy CX Cup, cyclocross Román Kupa, Bukarest, 2026. december 12., 1. hely', grosu: 'Viorel Grosu-emlékverseny, cyclocross, Zernest, 2026. november 22., 2. hely', dorna: 'Vatra Dornei, 2026. november', linia6: 'Linia 20, országúti verseny, Brassó – Brassópojána, 2026. szeptember, 6. hely Openben', italy: 'A román válogatottal Olaszországban, 2026. július', pozzo: 'Befutó a GP Città di Pozzolengón, Olaszország, 2026. július, 15. hely 102-ből', loamnes: 'Országos időfutam-bajnokság, Loamneș (Szeben megye), 2026. június 19., 7. hely', intors: 'Întorsura Buzăului Challenge, MTB, Bodzaforduló, 2026. május 31., 3. hely', wall: 'Road Grand Tour The Wall, országúti Román Kupa, Pucioasa, 2026. május 23.', rain: 'Cupa Primăverii, országút, 2. forduló, Bukarest, 2026. március 29.', spring: 'Cupa Primăverii, országút, 1. forduló, Bukarest, 2026. március 15.', rollers: 'Bemelegítés görgőn, Cupa Primăverii, Bukarest, 2026. március 15.', training: 'Országúton, a trikolór mezben', track: 'Országos pályabajnokság, Plovdiv, 2025. október', clipsH: 'Videók', cxH: 'Cyclocross', roadH: 'Országút', mtbH: 'MTB és pálya',
   },
   en: {
     title: 'Tamás Koréh, cyclist',
     intro: 'I’m 15 and I race cyclocross and road.',
     podH: 'Podiums',
-    pods: ['Romanian Cup, cyclocross, Pantelimon Park, Bucharest, December 2026, 1st', 'National track championships, Plovdiv, October 2025', 'National track championships, Plovdiv, October 2025', 'National cyclocross championships, Florești (Prahova), January 2025, 3rd', 'National XCE championships, Mediaș, July 2025, 3rd', 'Mediaș XCO & XCE, July 2025', 'National time trial championships, Ocna Sibiului, June 2025, 3rd', 'Playride Cup, Romanian MTB Cup, Cheile Grădiștei, 2025, 3rd', 'Mediaș Bike Marathon, May 2025, 1st', 'Criteriul Primăverii, XCO, Florești (Prahova), March 2025, 1st', 'Black Sea Cup, road, Constanța, April 2025, 3rd', 'Romanian Road Cup, Medgidia, April 2025, 4th', 'Aegyssus XCO, Romanian MTB Cup, Tulcea, 2025, 4th', 'Trofeul Alba Iulia, Romanian Road Cup, 2025, 3rd'],
-    made: 'Page made by my brother.', credit: 'Photos: Linia20, Romanian Cycling Federation, Traian Olinici, A Pedal Forward, Performance Training Systems and family.',
+    pods: ['MTB Academy CX Cup, Romanian Cyclocross Cup, Bucharest, 12 December 2026, 1st', 'Viorel Grosu Memorial, cyclocross, Zărnești, 22 November 2026, 2nd', 'Întorsura Buzăului Challenge, MTB, 31 May 2026, 3rd', 'Cupa Primăverii, road, round 2, Bucharest, 29 March 2026', 'National track championships, Plovdiv, October 2025', 'National track championships, Plovdiv, October 2025', 'National cyclocross championships, Florești (Prahova), January 2025, 3rd', 'National XCE championships, Mediaș, July 2025, 3rd', 'Mediaș XCO & XCE, July 2025', 'National time trial championships, Ocna Sibiului, June 2025, 3rd', 'Playride Cup, Romanian MTB Cup, Cheile Grădiștei, 2025, 3rd', 'Mediaș Bike Marathon, May 2025, 1st', 'Criteriul Primăverii, XCO, Florești (Prahova), March 2025, 1st', 'Black Sea Cup, road, Constanța, April 2025, 3rd', 'Romanian Road Cup, Medgidia, April 2025, 4th', 'Aegyssus XCO, Romanian MTB Cup, Tulcea, 2025, 4th', 'Trofeul Alba Iulia, Romanian Road Cup, 2025, 3rd'],
+    made: 'Page made by my brother.', credit: 'Photos: Linia20, Road Grand Tour, Dan Mazilu, Romanian Cycling Federation, Traian Olinici, A Pedal Forward, Performance Training Systems and family.',
     altMe: 'Tamás before the start, helmet on', altRide: 'Tamás on his road bike, in a blue jersey', altDirt: 'Tamás on a forest descent',
     name: 'Tamás Koréh',
     story: 'I’ve been riding seriously for five years. In 2026 I rode over 15,000 km and raced for Romania.',
@@ -58,6 +60,7 @@ const T = {
     maxH: 'Estimated maximum', max: [['15 s', '925', '16.2', ''], ['30 s', '770', '13.5', ''], ['1 min', '540', '9.5', ''], ['3 min', '400', '7.0', ''], ['5 min', '375', '6.6', ''], ['10 min', '340', '6.0', ''], ['20 min', '320', '5.6', '']],
     autumnH: 'September and October', autumn: [['15 s', '833', '15.4', '16 Sep'], ['30 s', '612', '11.3', '3 Sep'], ['1 min', '444', '7.9', '7 Oct']],
     power: [['10 s', '928', '17.2', '27 Jul'], ['15 s', '833', '15.4', '16 Sep'], ['30 s', '711', '12.5', '26 Dec'], ['1 min', '473', '8.8', '1 Aug'], ['5 min', '349', '6.5', '20 Sep, Brașov'], ['20 min', '307', '5.7', '3 Oct']],
+    academy: 'MTB Academy CX Cup, Romanian Cyclocross Cup, Bucharest, 12 December 2026, 1st', grosu: 'Viorel Grosu Memorial, cyclocross, Zărnești, 22 November 2026, 2nd', dorna: 'Vatra Dornei, November 2026', linia6: 'Linia 20, road race, Brașov – Poiana Brașov, September 2026, 6th in the Open', italy: 'With the Romanian team in Italy, July 2026', pozzo: 'The finish at GP Città di Pozzolengo, Italy, July 2026, 15th of 102', loamnes: 'National time trial championships, Loamneș (Sibiu), 19 June 2026, 7th', intors: 'Întorsura Buzăului Challenge, MTB, 31 May 2026, 3rd', wall: 'Road Grand Tour The Wall, Romanian Road Cup, Pucioasa, 23 May 2026', rain: 'Cupa Primăverii, road, round 2, Bucharest, 29 March 2026', spring: 'Cupa Primăverii, road, round 1, Bucharest, 15 March 2026', rollers: 'Warming up on rollers, Cupa Primăverii, Bucharest, 15 March 2026', training: 'On the road, in the tricolour jersey', track: 'National track championships, Plovdiv, October 2025', clipsH: 'Clips', cxH: 'Cyclocross', roadH: 'Road', mtbH: 'MTB and track',
   },
 };
 
@@ -67,9 +70,26 @@ const t = () => T[lang];
 
 // ---------- podium strip ----------
 const strip = $('#strip');
-const shots = [9, 10, 1, 11, 5, 14, 12, 13, 2, 3, 4, 6, 7, 8]; // podium-N.webp, same order as pods
+const shots = [9, 15, 16, 17, 10, 1, 11, 5, 14, 12, 13, 2, 3, 4, 6, 7, 8]; // podium-N.webp, same order as pods
 strip.innerHTML = shots.map(n => `<figure><img src="assets/img/podium-${n}.webp" alt=""><figcaption></figcaption></figure>`).join('');
 const figs = [...strip.children];
+
+// ---------- clips: silent, play only while on screen, click to pause ----------
+const clipStrip = $('#clips');
+const clips = [['bucuresti', 'academy', 0], ['zarnesti', 'grosu', 0], ['dorna', 'dorna', 0], ['balkan', 'balkan', 0], ['pozzolengo', 'pozzo', 0], ['sosea', 'training', 1], ['pucioasa', 'wall', 1], ['ploaie', 'rain', 0], ['role', 'rollers', 1]]; // file, caption, landscape
+clipStrip.innerHTML = clips.map(([f, k, wide]) => `<figure><button><video src="assets/vid/${f}.mp4" poster="assets/vid/${f}.webp" width="${wide ? 848 : 478}" height="${wide ? 478 : 850}" muted loop playsinline preload="none"></video></button><figcaption data-t="${k}"></figcaption></figure>`).join('');
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const play = v => { v.muted = true; v.play().catch(() => {}); };
+const watch = new IntersectionObserver(list => list.forEach(({ target: v, isIntersecting }) => {
+  if (!isIntersecting) v.pause();
+  else if (!calm && !v.dataset.off) play(v);
+}), { threshold: .5 });
+$$('#clips video').forEach(v => {
+  watch.observe(v);
+  v.parentElement.addEventListener('click', () => {
+    if (v.paused) { delete v.dataset.off; play(v); } else { v.dataset.off = 1; v.pause(); }
+  });
+});
 
 // ---------- language ----------
 function setLang(l, save) {
@@ -86,6 +106,7 @@ function setLang(l, save) {
   $('#autumn').innerHTML = group(t().autumnH, t().autumn);
   $('#max').innerHTML = group(t().maxH, t().max);
   figs.forEach((f, i) => { f.lastChild.textContent = f.firstChild.alt = t().pods[i]; });
+  $$('#clips button').forEach(b => b.setAttribute('aria-label', b.nextSibling.textContent));
   $$('.langs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   if (save) try { localStorage.setItem('lang', lang); } catch (e) { /* private window */ }
 }
