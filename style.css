@@ -42,6 +42,8 @@ h2, .line { font-size: clamp(1.9rem, 3.4vw, 3.2rem); }
 .pair img { height: 100%; object-fit: cover; }
 .pair img[data-alt=altMe] { object-position: 50% 0; }
 
+.cap { padding: .6rem var(--pad) 0; font-size: 1rem; }
+
 .podiums { padding: clamp(4.5rem, 9vw, 9rem) 0; }
 .podiums h2 { padding: 0 var(--pad) clamp(1.6rem, 2.5vw, 2.5rem); }
 .strip { display: flex; gap: var(--gap); overflow-x: auto; padding: 0 var(--pad) 1rem; scrollbar-width: thin; scrollbar-color: #000 transparent; }
