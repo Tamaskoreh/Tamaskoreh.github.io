@@ -22,6 +22,9 @@ h2, .line { font-size: clamp(1.9rem, 3.4vw, 3.2rem); }
 .hero-t { align-self: end; padding: 0 var(--pad) clamp(1.6rem, 4.5vh, 3rem); }
 .hero h1 { font-size: clamp(2.9rem, 6.6vw, 7.5rem); line-height: 1.02; }
 .hero p { margin-top: 1rem; }
+.social a { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; margin-left: -.6rem; }
+.social svg { width: 1.6rem; fill: currentColor; }
+.social a:hover { opacity: .6; }
 
 .line { max-width: 22em; padding: clamp(4.5rem, 10vw, 10rem) var(--pad); }
 .wins { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 6vw; padding: clamp(4rem, 8vw, 8rem) var(--pad); }
@@ -44,11 +47,14 @@ h2, .line { font-size: clamp(1.9rem, 3.4vw, 3.2rem); }
 .pair { display: grid; grid-template-columns: 4fr 9fr; gap: var(--gap); margin-top: var(--gap); }
 .pair.flip { grid-template-columns: 9fr 4fr; }
 .pair.even { grid-template-columns: 1fr 1fr; }
-.pair.even img { aspect-ratio: 4 / 3; }
-.pair img { height: 100%; object-fit: cover; }
+.pair img { aspect-ratio: 2 / 3; object-fit: cover; }
+.pair:not(.flip) figure + figure img, .pair.flip figure:first-child img { aspect-ratio: 3 / 2; }
+.pair.even figure:nth-child(n) img { aspect-ratio: 4 / 3; }
+.pair figcaption { padding: .6rem 1rem 1rem 0; font-size: 1rem; }
+.pair figure:first-child figcaption { padding-left: var(--pad); }
 .pair img[data-alt=altMe] { object-position: 50% 0; }
 
-.cap { padding: .6rem var(--pad) 0; font-size: 1rem; }
+.cap { padding: .6rem var(--pad) 1rem; font-size: 1rem; }
 
 .podiums { padding: clamp(4.5rem, 9vw, 9rem) 0; }
 .podiums h2 { padding: 0 var(--pad) clamp(1.6rem, 2.5vw, 2.5rem); }
@@ -70,6 +76,7 @@ h2, .line { font-size: clamp(1.9rem, 3.4vw, 3.2rem); }
   .hero-t { align-self: auto; padding-block: 1.4rem 0; }
   .full { aspect-ratio: 1; object-fit: cover; object-position: 51% 50%; }
   .wins, .pair, .pair.flip, .pair.even { grid-template-columns: minmax(0, 1fr); }
+  .pair figcaption { padding-inline: var(--pad); }
   .wins .power { grid-area: auto; }
   .wins td { padding-right: .7rem; }
   .wins td:last-child { white-space: normal; }
