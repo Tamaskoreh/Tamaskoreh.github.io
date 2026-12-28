@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M3 25 11 18 17 21 29 7' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/mona-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/img/race.webp" as="image">
-<link rel="stylesheet" href="style.css?v=50">
+<link rel="stylesheet" href="style.css?v=52">
 </head>
 <body>
 <header class="bar">
@@ -37,14 +37,30 @@
 
   <p class="line" data-t="story">Pedalez serios de cinci ani. Fiecare cursă începe cu o taxă de înscriere și un drum cu mașina.</p>
 
-  <img class="full" src="assets/img/climb.webp" width="1800" height="1200" loading="lazy" alt="Tamás în față, urmat de un alt ciclist" data-alt="altClimb">
+  <img class="full" src="assets/img/mud.webp" width="1440" height="959" loading="lazy" alt="Roata din față prin noroi, la ciclocros" data-alt="altMud">
+
+  <section class="wins">
+    <table>
+      <caption data-t="winsH">Rezultate</caption>
+      <tbody id="wins"></tbody>
+    </table>
+    <blockquote>
+      <p data-t="quote">„După ce am reluat colaborarea, reușește deja să bifeze prima victorie a sezonului.”</p>
+      <footer data-t="quoteBy">József Attila Málnási, antrenorul meu, 27 decembrie 2026</footer>
+    </blockquote>
+  </section>
+
   <div class="pair">
-    <img src="assets/img/olimpia.webp" width="1200" height="1799" loading="lazy" alt="Tamás pe bicicleta de șosea, în tricou albastru" data-alt="altRide">
+    <img src="assets/img/cross.webp" width="1240" height="1860" loading="lazy" alt="Tamás la ciclocros, prin pădure" data-alt="altCross">
+    <img src="assets/img/climb.webp" width="1800" height="1200" loading="lazy" alt="Tamás în față, urmat de un alt ciclist" data-alt="altClimb">
+  </div>
+  <div class="pair flip">
     <img src="assets/img/mtb.webp" width="1080" height="718" loading="lazy" alt="Tamás pe o coborâre în pădure" data-alt="altDirt">
+    <img src="assets/img/olimpia.webp" width="1200" height="1799" loading="lazy" alt="Tamás pe bicicleta de șosea, în tricou albastru" data-alt="altRide">
   </div>
 
   <section class="podiums" aria-labelledby="pod-h">
-    <h2 id="pod-h" data-t="podH">Podiumuri, din telefonul lui tata</h2>
+    <h2 id="pod-h" data-t="podH">Podiumuri</h2>
     <div class="strip" id="strip" tabindex="0" role="group" aria-labelledby="pod-h"></div>
   </section>
 
@@ -78,11 +94,11 @@
   </section>
 </main>
 
-<footer>
+<footer class="end">
   <p data-t="made">Pagină făcută de fratele meu.</p>
-  <p data-t="credit">Fotografii: Linia20 și familia.</p>
+  <p data-t="credit">Fotografii: Linia20, A Pedal Forward, Performance Training Systems și familia.</p>
   <p data-t="note">Ce acoperă fiecare sumă e orientativ.</p>
 </footer>
-<script src="app.js?v=50"></script>
+<script src="app.js?v=52"></script>
 </body>
 </html>
