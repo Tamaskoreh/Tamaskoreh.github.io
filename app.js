@@ -1,367 +1,209 @@
 // Everything a non-programmer needs to change lives in CONFIG.
 const CONFIG = {
-  // Ko-fi / Stripe link. Empty = the button opens the bank transfer details instead.
+  // Ko-fi link. Empty = the button shows the bank details instead.
   payLink: '',
-  bank: {
-    name: '',      // account holder, e.g. a parent
-    iban: '',
-    bank: '',
-    note: 'Tamás',
-  },
+  bank: { name: '', iban: '', bank: '', note: 'Tamás' },
+  // Where companies write. Empty = the button stays hidden.
   sponsorEmail: '',
 };
 
-// podium photos in the hall, with the label shown in the card notch
-const PODIUMS = [1, 4, 2, 6, 3, 12, 5, 10, 7, 8, 9, 11];
-
 const T = {
   ro: {
-    title: 'Tamás Koréh · ciclism U15',
-    menu: 'Meniu', langL: 'Limba', since: 'U15 · pe bicicletă din 2021', capTrack2: 'Pistă', capPod4: 'Podium · șosea', againBtn: 'Pune-mă la start', trackAlt: 'Tamás în tricoul albastru, pe bicicleta de cursă',
-    loading: 'Încarc sezonul',
-    first: 'Tamás', last: 'Koréh',
-    topBtn: 'Susține',
-    rcTab: 'Sezonul 2027', cat: 'Șosea · MTB · Pistă',
-    sideA: 'Ciclist', sideB: 'din România', scroll: 'Derulează',
-    msgKicker: 'Mesaj de la Tamás',
-    manifesto: '<strong>Pedalez</strong> serios de cinci ani. Șosea, MTB și pistă. În decembrie am concurat pe <strong>velodrom</strong>, în Bulgaria. Acum caut firme care să vină cu mine la <strong>start</strong>.',
-    capRoad: 'Șosea · Linia20', capPod1: 'Podium · pistă', capTrack: 'Înainte de start', capMtb: 'Munte · MTB',
-    capPod2: 'Podium · Cupa României', capRoad2: 'Șosea', capPod3: 'Podium · MTB',
-    q1: 'Fiecare cursă a mea începe cu <span>o taxă de înscriere</span> și <span>un drum</span>.',
-    q2: 'Tricoul meu stă <span>pe podium</span>, în poze și în clasamente. Locul de pe piept <span>încă e liber</span>.',
-    onA: 'Pe', onB: 'Șosea', onTxt: 'Curse de un weekend, cu plutonul, prin toată țara.',
-    offA: 'Pe', offB: 'Pistă', offTxt: 'Velodromul, iarna. Și MTB, când e pământul uscat.',
-    hallA: 'Podiumuri', hallB: 'din telefonul lui tata',
-    hallTxt: 'Le-a făcut tata, de pe margine, la fiecare cursă. Pe rând, cum au venit.',
-    hallEnd: 'Vreau să mai adaug câteva în 2027.', hallBtn: 'Ajută-mă', podium: 'Podium',
-    stLabel: 'Sezonul 2027', stTitle: '<span>Pune-mă</span> <em>la</em> <span>start</span>',
-    stLede: 'Banii merg pe taxe de înscriere, drum și piese. Alegi suma, eu îți spun pe ce se duce.',
-    pick: 'Alege suma', other: 'Altă sumă', otherPh: 'altă sumă',
-    give: n => `Susține-mă cu ${n} lei`,
-    buys: { 50: 'o taxă de înscriere', 100: 'plinul până la cursă', 250: 'o pereche de cauciucuri', 500: 'un weekend de concurs' },
-    buysOther: 'orice ajută',
-    bank: 'Sau prin transfer bancar',
-    holder: 'Titular', ibanL: 'IBAN', bankL: 'Banca', noteL: 'Mențiune',
-    soon: 'Detaliile contului vin în curând.',
-    ptA: 'Parteneri', ptB: '& firme',
-    ptTxt: 'Firma ta pe pieptul meu, la fiecare start și pe fiecare podium. Scrie numele și vezi cum arată.',
-    spType: 'Scrie numele firmei', spPh: 'Firma ta', spBtn: 'Vreau locul ăsta',
-    spMail: 'Vreau locul de pe tricoul lui Tamás',
-    ftPages: 'Pagina', ftHome: 'Acasă', ftNote: 'Notă',
-    demo: 'Demo · texte și sume provizorii',
-    ftBig: '<span>Mereu</span> <em>la</em><br><span>start</span>.',
-    made: 'Pagină făcută de fratele meu.',
-    credit: 'Fotografii de curse: Linia20 și familia.',
-    heroAlt: 'Tamás înainte de start, cu casca pe cap',
-    roadAlt: 'Pluton la o cursă de șosea', mtbAlt: 'Coborâre pe pământ la o cursă de MTB', podAlt: 'Podium',
+    title: 'Tamás Koréh, ciclist', first: 'Tamás', last: 'Koréh',
+    navFirms: 'Pentru firme', navGive: 'Susține',
+    intro: 'Am 15 ani și concurez la ciclocros și șosea. Caut firme care să vină cu mine la start.',
+    cta: 'Susține sezonul 2027',
+    story1: 'Pedalez serios de cinci ani. Iarna e ciclocros, vara e șosea.',
+    story2: 'Fiecare cursă începe la fel: o taxă de înscriere și un drum cu mașina.',
+    podH: 'Podiumuri, din telefonul lui tata',
+    pods: ['Pe velodrom', 'Mediaș Bike Marathon, mai 2025', 'Domeniul Cantacuzino', 'La mare', 'Mediaș', 'Cupa României, Medgidia', 'Aegyssus XCO, Tulcea', 'Cupa României'],
+    giveH: 'Cât urci cu mine?', giveP: 'Banii merg pe înscrieri, drum și piese.', pick: 'Alege suma',
+    buys: { 50: 'O taxă de înscriere', 100: 'Plinul până la cursă', 250: 'O pereche de cauciucuri', 500: 'Un weekend de concurs' }, any: 'Orice sumă ajută',
+    other: 'Altă sumă, în lei', go: n => `Susține cu ${n} lei`,
+    soon: 'Contul pentru donații nu e deschis încă. Revino în curând.', bank: ['Titular', 'IBAN', 'Banca', 'Mențiune'],
+    firmH: 'Locul de pe piept e liber',
+    firmP: 'Firma ta poate fi pe tricoul meu la fiecare start din 2027. Scrie numele, ca să vezi cum arată.',
+    firmL: 'Numele firmei', firmPh: 'Firma ta', firmBtn: 'Vreau locul ăsta', mail: 'Vreau locul de pe tricoul lui Tamás',
+    made: 'Pagină făcută de fratele meu.', credit: 'Fotografii: Linia20 și familia.', note: 'Ce acoperă fiecare sumă e orientativ.',
+    altMe: 'Tamás înainte de start, cu casca pe cap', altRide: 'Tamás pe bicicleta de șosea, în tricou albastru', altDirt: 'Tamás pe o coborâre în pădure',
   },
   hu: {
-    title: 'Koréh Tamás · kerékpár U15',
-    menu: 'Menü', langL: 'Nyelv', since: 'U15 · 2021 óta kerékpáron', capTrack2: 'Pálya', capPod4: 'Dobogó · országúti', againBtn: 'Állíts rajthoz', trackAlt: 'Tamás kék mezben, versenykerékpáron',
-    loading: 'Töltöm a szezont',
-    first: 'Koréh', last: 'Tamás',
-    topBtn: 'Támogass',
-    rcTab: '2027-es szezon', cat: 'Országúti · MTB · Pálya',
-    sideA: 'Kerékpáros', sideB: 'Romániából', scroll: 'Görgess',
-    msgKicker: 'Üzenet Tamástól',
-    manifesto: 'Öt éve <strong>tekerek</strong> komolyan. Országúti, MTB és pálya. Decemberben <strong>velodromon</strong> versenyeztem, Bulgáriában. Most cégeket keresek, akik velem jönnek a <strong>rajthoz</strong>.',
-    capRoad: 'Országúti · Linia20', capPod1: 'Dobogó · pálya', capTrack: 'Rajt előtt', capMtb: 'Hegyi · MTB',
-    capPod2: 'Dobogó · Román Kupa', capRoad2: 'Országúti', capPod3: 'Dobogó · MTB',
-    q1: 'Minden versenyem <span>egy nevezési díjjal</span> és <span>egy úttal</span> kezdődik.',
-    q2: 'A mezem ott van <span>a dobogón</span>, a fotókon és az eredménylistákon. A mellkasomon <span>még szabad a hely</span>.',
-    onA: 'Az', onB: 'Úton', onTxt: 'Hétvégi versenyek a mezőnnyel, az egész országban.',
-    offA: 'A', offB: 'Pályán', offTxt: 'Télen a velodrom. És MTB, ha száraz a föld.',
-    hallA: 'Dobogók', hallB: 'apa telefonjából',
-    hallTxt: 'Apa fotózta őket a pálya széléről, minden versenyen. Sorban, ahogy jöttek.',
-    hallEnd: '2027-ben szeretnék még néhányat hozzátenni.', hallBtn: 'Segíts', podium: 'Dobogó',
-    stLabel: '2027-es szezon', stTitle: '<span>Állíts</span> <em>a</em> <span>rajthoz</span>',
-    stLede: 'A pénz nevezési díjakra, útra és alkatrészekre megy. Te választod az összeget, én megmondom, mire megy.',
-    pick: 'Válassz összeget', other: 'Más összeg', otherPh: 'más összeg',
-    give: n => `Támogass ${n} lejjel`,
-    buys: { 50: 'egy nevezési díj', 100: 'a benzin a versenyig', 250: 'egy pár gumi', 500: 'egy verseny-hétvége' },
-    buysOther: 'minden számít',
-    bank: 'Vagy banki átutalással',
-    holder: 'Számlatulajdonos', ibanL: 'IBAN', bankL: 'Bank', noteL: 'Közlemény',
-    soon: 'A számlaadatok hamarosan jönnek.',
-    ptA: 'Partnerek', ptB: '& cégek',
-    ptTxt: 'A céged a mellkasomon, minden rajtnál és minden dobogón. Írd be a nevet, és nézd meg, hogy mutat.',
-    spType: 'Írd be a céged nevét', spPh: 'A céged', spBtn: 'Ezt a helyet kérem',
-    spMail: 'Szeretném a helyet Tamás mezén',
-    ftPages: 'Oldal', ftHome: 'Kezdőlap', ftNote: 'Megjegyzés',
-    demo: 'Demó · a szövegek és összegek ideiglenesek',
-    ftBig: '<span>Mindig</span> <em>a</em><br><span>rajtnál</span>.',
-    made: 'Az oldalt a bátyám készítette.',
-    credit: 'Versenyfotók: Linia20 és a család.',
-    heroAlt: 'Tamás a rajt előtt, sisakban',
-    roadAlt: 'Mezőny egy országúti versenyen', mtbAlt: 'Lejtmenet egy MTB-versenyen', podAlt: 'Dobogó',
+    title: 'Koréh Tamás, kerékpáros', first: 'Koréh', last: 'Tamás',
+    navFirms: 'Cégeknek', navGive: 'Támogatás',
+    intro: '15 éves vagyok, cyclocrossban és országúton versenyzem. Cégeket keresek, akik velem jönnek a rajthoz.',
+    cta: 'Támogasd a 2027-es szezont',
+    story1: 'Öt éve tekerek komolyan. Télen cyclocross, nyáron országút.',
+    story2: 'Minden verseny ugyanúgy kezdődik: egy nevezési díjjal és egy autóúttal.',
+    podH: 'Dobogók, apa telefonjából',
+    pods: ['A velodromon', 'Mediaș Bike Marathon, 2025. május', 'Domeniul Cantacuzino', 'A tengernél', 'Medgyes', 'Román Kupa, Medgidia', 'Aegyssus XCO, Tulcea', 'Román Kupa'],
+    giveH: 'Meddig jössz velem?', giveP: 'A pénz nevezésekre, útra és alkatrészekre megy.', pick: 'Válassz összeget',
+    buys: { 50: 'Egy nevezési díj', 100: 'Benzin a versenyig', 250: 'Egy pár gumi', 500: 'Egy versenyhétvége' }, any: 'Minden összeg segít',
+    other: 'Más összeg, lejben', go: n => `Támogatom: ${n} lej`,
+    soon: 'A támogatói számla még nincs megnyitva. Nézz vissza hamarosan.', bank: ['Számlatulajdonos', 'IBAN', 'Bank', 'Közlemény'],
+    firmH: 'A mellkasomon még van hely',
+    firmP: 'A céged ott lehet a mezemen 2027 minden rajtjánál. Írd be a nevét, és nézd meg, hogy mutat.',
+    firmL: 'A cég neve', firmPh: 'A céged', firmBtn: 'Ezt a helyet kérem', mail: 'Szeretném a helyet Tamás mezén',
+    made: 'Az oldalt a bátyám készítette.', credit: 'Fotók: Linia20 és a család.', note: 'Az összegeknél írt példák tájékoztató jellegűek.',
+    altMe: 'Tamás a rajt előtt, sisakban', altRide: 'Tamás országúti kerékpáron, kék mezben', altDirt: 'Tamás egy erdei lejtőn',
   },
   en: {
-    title: 'Tamás Koréh · U15 cycling',
-    menu: 'Menu', langL: 'Language', since: 'U15 · riding since 2021', capTrack2: 'Track', capPod4: 'Podium · road', againBtn: 'Put me on the start line', trackAlt: 'Tamás in the blue jersey, on his race bike',
-    loading: 'Loading the season',
-    first: 'Tamás', last: 'Koréh',
-    topBtn: 'Back me',
-    rcTab: '2027 season', cat: 'Road · MTB · Track',
-    sideA: 'Cyclist', sideB: 'from Romania', scroll: 'Scroll',
-    msgKicker: 'Message from Tamás',
-    manifesto: 'Five years of <strong>serious</strong> riding. Road, MTB and track. In December I raced on the <strong>velodrome</strong>, in Bulgaria. Now I’m looking for companies to come with me to the <strong>start</strong>.',
-    capRoad: 'Road · Linia20', capPod1: 'Podium · track', capTrack: 'Before the start', capMtb: 'Mountain · MTB',
-    capPod2: 'Podium · Romanian Cup', capRoad2: 'Road', capPod3: 'Podium · MTB',
-    q1: 'Every race of mine starts with <span>an entry fee</span> and <span>a drive</span>.',
-    q2: 'My jersey is <span>on the podium</span>, in the photos and in the results. The spot on my chest <span>is still free</span>.',
-    onA: 'On', onB: 'Road', onTxt: 'Weekend races with the bunch, all over the country.',
-    offA: 'On', offB: 'Track', offTxt: 'The velodrome in winter. And MTB when the dirt is dry.',
-    hallA: 'Podiums', hallB: 'from dad’s phone',
-    hallTxt: 'Dad took them from the side of the road, at every race. One after another, as they came.',
-    hallEnd: 'I want to add a few more in 2027.', hallBtn: 'Help me', podium: 'Podium',
-    stLabel: '2027 season', stTitle: '<span>Put me</span> <em>on the</em> <span>start line</span>',
-    stLede: 'The money goes on entry fees, travel and parts. You pick the amount, I tell you what it pays for.',
-    pick: 'Choose an amount', other: 'Other amount', otherPh: 'other amount',
-    give: n => `Back me with ${n} lei`,
-    buys: { 50: 'one entry fee', 100: 'fuel to the race', 250: 'a pair of tyres', 500: 'a race weekend' },
-    buysOther: 'every bit helps',
-    bank: 'Or by bank transfer',
-    holder: 'Account holder', ibanL: 'IBAN', bankL: 'Bank', noteL: 'Reference',
-    soon: 'Account details coming soon.',
-    ptA: 'Partners', ptB: '& companies',
-    ptTxt: 'Your company on my chest, at every start and on every podium. Type the name and see how it looks.',
-    spType: 'Type your company name', spPh: 'Your company', spBtn: 'I want this spot',
-    spMail: "I want the spot on Tamás's jersey",
-    ftPages: 'Pages', ftHome: 'Home', ftNote: 'Note',
-    demo: 'Demo · copy and amounts are placeholders',
-    ftBig: '<span>Always</span> <em>at the</em><br><span>start</span>.',
-    made: 'Page made by my brother.',
-    credit: 'Race photos: Linia20 and the family.',
-    heroAlt: 'Tamás before the start, helmet on',
-    roadAlt: 'The bunch in a road race', mtbAlt: 'A dirt descent in an MTB race', podAlt: 'Podium',
+    title: 'Tamás Koréh, cyclist', first: 'Tamás', last: 'Koréh',
+    navFirms: 'For companies', navGive: 'Back me',
+    intro: 'I’m 15 and I race cyclocross and road. I’m looking for companies to come to the start line with me.',
+    cta: 'Back the 2027 season',
+    story1: 'I’ve been riding seriously for five years. Cyclocross in winter, road in summer.',
+    story2: 'Every race starts the same way: an entry fee and a drive.',
+    podH: 'Podiums, from dad’s phone',
+    pods: ['At the velodrome', 'Mediaș Bike Marathon, May 2025', 'Domeniul Cantacuzino', 'By the sea', 'Mediaș', 'Romanian Cup, Medgidia', 'Aegyssus XCO, Tulcea', 'Romanian Cup'],
+    giveH: 'How far will you climb with me?', giveP: 'The money goes on entries, travel and parts.', pick: 'Choose an amount',
+    buys: { 50: 'One entry fee', 100: 'Fuel to the race', 250: 'A pair of tyres', 500: 'A race weekend' }, any: 'Any amount helps',
+    other: 'Other amount, in lei', go: n => `Give ${n} lei`,
+    soon: 'The donation account isn’t open yet. Please check back soon.', bank: ['Account holder', 'IBAN', 'Bank', 'Reference'],
+    firmH: 'The spot on my chest is free',
+    firmP: 'Your company could be on my jersey at every start in 2027. Type the name to see how it looks.',
+    firmL: 'Company name', firmPh: 'Your company', firmBtn: 'I want this spot', mail: 'I want the spot on Tamás’s jersey',
+    made: 'Page made by my brother.', credit: 'Photos: Linia20 and family.', note: 'What each amount covers is a rough guide.',
+    altMe: 'Tamás before the start, helmet on', altRide: 'Tamás on his road bike, in a blue jersey', altDirt: 'Tamás on a forest descent',
   },
 };
 
-const $ = s => document.querySelector(s);
-const give = $('#give'), go = $('#go'), buys = $('#buys'), other = $('#other');
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || new URLSearchParams(location.search).has('still');
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let lang = 'ro';
-let reManifesto = null;
+const t = () => T[lang];
 
-function store(k, v) { try { v === undefined ? (v = localStorage.getItem(k)) : localStorage.setItem(k, v); } catch (e) { v = null; } return v; }
+// ---------- podium strip ----------
+const strip = $('#strip');
+strip.innerHTML = T.ro.pods.map((_, i) => `<figure><img src="assets/img/podium-${i + 1}.webp" alt=""><figcaption></figcaption></figure>`).join('');
+const figs = [...strip.children];
+function light() {
+  const max = strip.scrollWidth - strip.clientWidth;
+  // the reading point slides left to right with the scroll, so the first and last photo get their turn
+  const x = strip.getBoundingClientRect().left + strip.clientWidth * (max > 0 ? .15 + .7 * strip.scrollLeft / max : .5);
+  let best = figs[0], d = Infinity;
+  for (const f of figs) { const r = f.getBoundingClientRect(), k = Math.abs(r.left + r.width / 2 - x); if (k < d) { d = k; best = f; } }
+  figs.forEach(f => f.classList.toggle('on', f === best));
+}
+strip.addEventListener('scroll', light, { passive: true });
 
-function amount() {
-  const o = parseInt(other.value, 10);
-  if (o > 0) return o;
-  return parseInt(give.querySelector('input[name=amt]:checked')?.value || '100', 10);
+// ---------- the climb: a stage profile, the wheel rolls up to the chosen amount ----------
+const climb = $('#climb'), svg = climb.querySelector('svg'), done = svg.querySelector('.done');
+const AMTS = [50, 100, 250, 500], AT = [.13, .36, .62, .88];
+// x and height of the road, both 0..1
+const PROFILE = [[0, .1], [.06, .13], [.13, .24], [.2, .2], [.28, .31], [.36, .42], [.43, .37], [.52, .5], [.62, .64], [.69, .58], [.78, .75], [.88, .9], [1, .8]];
+let pts = [], len = 0, pos = 0, raf = 0;
+function heightAt(x) {
+  const i = Math.max(1, PROFILE.findIndex(p => p[0] >= x)), [a, h] = PROFILE[i - 1], [b, k] = PROFILE[i];
+  return h + (k - h) * (x - a) / (b - a);
+}
+function drawClimb() {
+  const w = climb.clientWidth, h = climb.clientHeight, y = v => h * .97 - v * h * .8;
+  const d = 'M' + PROFILE.map(([a, b]) => `${(a * w).toFixed(1)} ${y(b).toFixed(1)}`).join('L');
+  svg.querySelector('.road').setAttribute('d', d);
+  done.setAttribute('d', d);
+  svg.querySelector('.hill').setAttribute('d', `${d}V${h}H0Z`);
+  len = done.getTotalLength();
+  climb.querySelectorAll('label').forEach((l, i) => { l.style.left = AT[i] * w + 'px'; l.style.top = Math.min(y(heightAt(AT[i])), h - 66) + 'px'; });
+  pts = Array.from({ length: 401 }, (_, i) => done.getPointAtLength(len * i / 400).x / w);
+  place(pos);
+}
+function place(x) {
+  pos = x;
+  const i = Math.max(1, pts.findIndex(p => p >= x));
+  const s = len * (i - 1 + (x - pts[i - 1]) / (pts[i] - pts[i - 1])) / 400;
+  const p = done.getPointAtLength(s), q = done.getPointAtLength(Math.min(len, s + 9)), o = done.getPointAtLength(Math.max(0, s - 9));
+  const a = Math.atan2(q.y - o.y, q.x - o.x), r = 20;
+  done.style.strokeDasharray = `${s} ${len}`;
+  svg.querySelector('.wheel').setAttribute('transform', `translate(${p.x + Math.sin(a) * r} ${p.y - Math.cos(a) * r})`);
+  svg.querySelector('.spin').setAttribute('transform', `rotate(${s / 17 * 57.3})`);
+}
+function target(n) {
+  if (n <= 50) return AT[0] * n / 50;
+  if (n >= 500) return AT[3];
+  const i = AMTS.findIndex(a => a >= n);
+  return AT[i - 1] + (AT[i] - AT[i - 1]) * (n - AMTS[i - 1]) / (AMTS[i] - AMTS[i - 1]);
+}
+function ride(to) {
+  cancelAnimationFrame(raf);
+  if (still) return place(to);
+  const from = pos, t0 = performance.now(), ms = 500 + 1100 * Math.abs(to - from);
+  const step = now => {
+    const k = Math.min(1, Math.max(0, (now - t0) / ms)), e = k < .5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2;
+    place(from + (to - from) * e);
+    if (k < 1) raf = requestAnimationFrame(step);
+  };
+  raf = requestAnimationFrame(step);
 }
 
+const form = $('#give'), other = $('#other');
+const amount = () => parseInt(other.value, 10) || parseInt(form.elements.amt.value, 10) || 100;
 function paint() {
-  const t = T[lang], n = amount();
-  go.querySelector('span').textContent = t.give(n);
-  buys.textContent = '= ' + (t.buys[n] || t.buysOther);
+  const n = amount();
+  $('#go').textContent = t().go(n);
+  $('#buys').textContent = t().buys[n] || t().any;
 }
-
-// the hall cards: notched frame like Lando's helmet grid
-const frame = '<svg class="FR" viewBox="0 0 407 411" preserveAspectRatio="none" aria-hidden="true"><use href="#frame"/></svg>';
-$('#grid').innerHTML = PODIUMS.map((n, i) =>
-  `<figure class="card">${frame.replace('FR', 'frame')}${frame.replace('FR', 'frame-hi')}` +
-  `<div class="img"><img src="assets/img/pod${String(n).padStart(2, '0')}.webp" loading="lazy" alt=""><i class="reveal"></i></div>` +
-  `<figcaption><span class="pl">Podium</span><b>${String(i + 1).padStart(2, '0')}</b></figcaption></figure>`).join('');
-
-let afterLang = null;
-function setLang(l) {
-  clearSplits();
-  if (!T[l]) l = 'ro';
-  lang = l;
-  const t = T[l];
-  document.documentElement.lang = l;
-  document.title = t.title;
-  document.querySelectorAll('[data-i18n]').forEach(el => { const v = t[el.dataset.i18n]; if (typeof v === 'string') el.textContent = v; });
-  document.querySelectorAll('[data-i18n-html]').forEach(el => { const v = t[el.dataset.i18nHtml]; if (typeof v === 'string') el.innerHTML = v; });
-  document.querySelectorAll('[data-i18n-alt]').forEach(el => { el.alt = t[el.dataset.i18nAlt]; });
-  document.querySelectorAll('#grid img').forEach(el => { el.alt = t.podAlt; });
-  document.querySelectorAll('#grid .pl').forEach(el => { el.textContent = t.podium; });
-  document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
-  $('#sp-name').placeholder = t.spPh;
-  other.placeholder = t.otherPh;
-  chest();
-  bankData();
-  paint();
-  store('lang', l);
-  if (afterLang) afterLang();
-}
-
-function bankData() {
-  const t = T[lang], b = CONFIG.bank, dl = $('#bank-data');
-  if (!b.iban) { dl.innerHTML = `<dd style="grid-column:1/-1">${t.soon}</dd>`; return; }
-  const rows = [[t.holder, b.name], [t.ibanL, b.iban], [t.bankL, b.bank], [t.noteL, b.note]].filter(r => r[1]);
-  dl.innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
-}
-
-give.addEventListener('change', e => { if (e.target.name === 'amt') other.value = ''; paint(); });
+form.addEventListener('change', e => { if (e.target.name === 'amt') { other.value = ''; paint(); ride(target(amount())); } });
 other.addEventListener('input', () => {
-  if (other.value) give.querySelectorAll('input[name=amt]').forEach(r => { r.checked = false; });
-  paint();
+  const n = parseInt(other.value, 10);
+  form.querySelectorAll('[name=amt]').forEach(r => { r.checked = n ? +r.value === n : r.value === '100'; });
+  paint(); ride(target(amount()));
 });
-give.addEventListener('submit', e => {
+function bank() {
+  const b = CONFIG.bank, box = $('#bank');
+  box.replaceChildren();
+  if (!b.iban) { box.textContent = t().soon; return; }
+  const dl = document.createElement('dl');
+  [b.name, b.iban, b.bank, b.note].forEach((v, i) => {
+    if (!v) return;
+    const dt = document.createElement('dt'), dd = document.createElement('dd');
+    dt.textContent = t().bank[i]; dd.textContent = v; dl.append(dt, dd);
+  });
+  box.append(dl);
+}
+form.addEventListener('submit', e => {
   e.preventDefault();
   if (CONFIG.payLink) { location.href = CONFIG.payLink; return; }
-  const d = give.querySelector('.bank');
-  d.open = true;
-  d.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  $('#bank').hidden = false; $('#bank').focus();
 });
-document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
 // ---------- jersey ----------
-const spName = $('#sp-name'), chestEl = $('#chest'), jersey = $('.jersey');
-function chest() {
-  const v = spName.value.trim().toUpperCase();
-  chestEl.textContent = v || T[lang].spPh.toUpperCase();
-  let fs = 46;
-  chestEl.setAttribute('font-size', fs);
-  for (let k = 0; k < 3; k++) {
-    const w = chestEl.getBBox().width;
-    if (w <= 168) break;
-    fs = fs * 168 / w;
-    chestEl.setAttribute('font-size', fs.toFixed(1));
+const firm = $('#firm'), chest = $('#chest');
+function wear() {
+  const v = firm.value.trim();
+  chest.textContent = (v || t().firmPh).toLocaleUpperCase(lang);
+  chest.setAttribute('font-size', 44);
+  const w = chest.getBBox().width, fs = Math.min(44, 44 * 180 / w);
+  chest.setAttribute('font-size', fs);
+  chest.setAttribute('y', 186 + fs * .36);
+  if (CONFIG.sponsorEmail) {
+    $('#firm-go').hidden = false;
+    $('#firm-go').href = `mailto:${CONFIG.sponsorEmail}?subject=${encodeURIComponent(t().mail + (v ? `: ${v}` : ''))}`;
   }
-  jersey.classList.toggle('filled', !!v);
-  const mail = CONFIG.sponsorEmail;
-  const subj = encodeURIComponent(T[lang].spMail + (v ? ` · ${spName.value.trim()}` : ''));
-  $('#sp-go').href = mail ? `mailto:${mail}?subject=${subj}` : '#sponsori';
 }
-spName.addEventListener('input', () => { chest(); chestEl.classList.remove('pop'); void chestEl.getBBox(); chestEl.classList.add('pop'); });
+firm.addEventListener('input', wear);
 
-// ---------- menu ----------
-const ham = $('#ham'), menu = $('#menu');
-let lenis = null;
-function setMenu(open) {
-  document.body.classList.toggle('menu-open', open);
-  ham.setAttribute('aria-expanded', String(open));
-  menu.setAttribute('aria-hidden', String(!open));
-  if (lenis) open ? lenis.stop() : lenis.start();
+// ---------- language ----------
+function setLang(l, save) {
+  lang = T[l] ? l : 'ro';
+  document.documentElement.lang = lang;
+  document.title = t().title;
+  $$('[data-t]').forEach(el => { el.textContent = t()[el.dataset.t]; });
+  $$('[data-alt]').forEach(el => { el.alt = t()[el.dataset.alt]; });
+  figs.forEach((f, i) => { f.lastChild.textContent = f.firstChild.alt = t().pods[i]; });
+  $$('.langs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  firm.placeholder = t().firmPh;
+  paint(); bank(); wear();
+  if (save) try { localStorage.setItem('lang', lang); } catch (e) { /* private window */ }
 }
-ham.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
-addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+$$('.langs button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
 
-// ---------- nav colour follows whatever is under it ----------
-const themed = [...document.querySelectorAll('[data-nav]')];
-function navTheme() {
-  const y = 50;
-  let hit = null;
-  for (const el of themed) { const r = el.getBoundingClientRect(); if (r.top <= y && r.bottom > y) hit = el; }
-  let dark = hit && hit.dataset.nav === 'dark';
-  if (hit && hit.classList.contains('htrack')) dark = !hit.classList.contains('is-light');
-  document.body.classList.toggle('nav-dark', !!dark);
-}
-
-// ---------- motion ----------
-const COLORS = { lime: '#d2ff00', 'lime-off': '#b2c73a' };
-let splits = [];
-// Lando's "high lines": each line is clipped open from the left while a colour bar wipes off to the right
-function clearSplits() {
-  splits.forEach(s => { s.st && s.st.kill(); s.tl && s.tl.kill(); s.split.revert(); });
-  splits = [];
-}
-function highLines() {
-  clearSplits();
-  document.querySelectorAll('[data-high]').forEach(el => {
-    const color = COLORS[el.dataset.high] || COLORS.lime;
-    const split = new SplitText(el, { type: 'lines', linesClass: 'line' });
-    const tl = gsap.timeline({ paused: true });
-    split.lines.forEach((ln, i) => {
-      const bar = document.createElement('i');
-      bar.className = 'hl'; bar.style.background = color;
-      ln.appendChild(bar);
-      gsap.set(ln, { clipPath: 'inset(0 100% 0 0)' });
-      tl.to(ln, { clipPath: 'inset(0 0% 0 0)', duration: .6, ease: 'power2.out' }, i * .15)
-        .to(bar, { scaleX: 0, duration: .6, ease: 'power2.inOut' }, i * .15 + .3);
-    });
-    const inTrack = el.closest('.h-track');
-    const st = ScrollTrigger.create(inTrack && hTween
-      ? { trigger: el, containerAnimation: hTween, start: 'left 85%', once: true, onEnter: () => tl.play() }
-      : { trigger: el, start: 'top 90%', once: true, onEnter: () => tl.play() });
-    splits.push({ split, tl, st });
-  });
-}
-
-let hTween = null;
-function motion() {
-  if (reduce || !window.gsap || !window.ScrollTrigger) {
-    document.body.classList.add('no-motion');
-    addEventListener('scroll', navTheme, { passive: true });
-    // without motion the horizontal strip just scrolls sideways by hand
-    const sticky = $('.h-sticky'); sticky.style.position = 'relative'; sticky.style.overflowX = 'auto';
-    return;
-  }
-  gsap.registerPlugin(ScrollTrigger, SplitText);
-
-  if (window.Lenis) {
-    lenis = new Lenis({ lerp: 0.1 });
-    lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add(t => lenis.raf(t * 1000));
-    gsap.ticker.lagSmoothing(0);
-    document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
-      const id = a.getAttribute('href'); const el = id.length > 1 && document.querySelector(id);
-      if (el) { e.preventDefault(); lenis.scrollTo(el, { duration: 2, easing: t => (t < .5 ? 16 * t ** 5 : 1 - (-2 * t + 2) ** 5 / 2) }); }
-    }));
-  }
-  ScrollTrigger.create({ start: 0, end: 'max', onUpdate: navTheme });
-
-  // hero
-  gsap.from('.hero-cut', { yPercent: 14, opacity: 0, duration: 2, ease: 'expo.out', delay: 1 });
-  gsap.fromTo('.next', { clipPath: 'ellipse(100% 0% at 50% 0)' }, { clipPath: 'ellipse(100% 120% at 50% 0)', duration: 1.5, ease: 'power2.inOut', delay: 1.4 });
-  gsap.to('.hero-cut', { yPercent: 8, scale: .95, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-
-  // message: signature is written by the scroll, photos cross-fade behind it
-  gsap.to('.sig path', { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: '.msg', start: 'top center', end: 'bottom 80%', scrub: 1 } });
-  const ph = gsap.utils.toArray('.msg-photos img');
-  const pt = gsap.timeline({ scrollTrigger: { trigger: '.msg', start: 'top bottom', end: 'bottom top', scrub: true } });
-  ph.forEach((im, i) => { if (i) pt.to(ph[i - 1], { opacity: 0, duration: 1 }, i).to(im, { opacity: .55, duration: 1 }, i); });
-  gsap.from('.msg-win', { scale: .7, ease: 'none', scrollTrigger: { trigger: '.msg', start: 'top bottom', end: 'center center', scrub: true } });
-
-  // horizontal track: section is as tall as the strip is wide
-  const sec = $('.htrack'), track = $('.h-track');
-  const size = () => { sec.style.height = (track.scrollWidth - innerWidth + innerHeight) + 'px'; };
-  size();
-  hTween = gsap.to(track, { x: () => -(track.scrollWidth - innerWidth), ease: 'none', scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 1, invalidateOnRefresh: true, onRefreshInit: size,
-    onUpdate: s => { sec.classList.toggle('is-light', s.progress > .45); } } });
-  gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: true } })
-    .to(sec, { backgroundColor: '#535450', color: '#111112', ease: 'none', duration: .45 })
-    .to(sec, { backgroundColor: '#f4f4ed', ease: 'none', duration: .55 });
-  gsap.utils.toArray('.h-img img').forEach(img => gsap.fromTo(img, { x: '-4rem' }, { x: '0rem', ease: 'none', scrollTrigger: { trigger: img.parentNode, containerAnimation: hTween, start: 'left right', end: 'right left', scrub: true } }));
-  gsap.utils.toArray('.h-quote svg path').forEach(p => gsap.to(p, { strokeDashoffset: 0, duration: 1.2, ease: 'power2.inOut', scrollTrigger: { trigger: p.closest('.h-quote'), containerAnimation: hTween, start: 'left 75%' } }));
-
-  // on road / on track, then the photo opens up into the podium wall
-  gsap.from('.otot-rider', { xPercent: -40, ease: 'none', scrollTrigger: { trigger: '.otot', start: 'top bottom', end: 'center center', scrub: true } });
-  gsap.from('.otot-face', { xPercent: 30, ease: 'none', scrollTrigger: { trigger: '.otot', start: 'top bottom', end: 'center center', scrub: true } });
-  gsap.from('.otot-w > *', { yPercent: 100, clipPath: 'inset(0 0 100% 0)', stagger: .08, duration: 1.5, ease: 'power2.inOut', scrollTrigger: { trigger: '.otot', start: 'top 55%' } });
-  gsap.to('.otot-end-img', { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: { trigger: '.otot-end', start: 'top bottom', end: 'bottom bottom', scrub: true } });
-  gsap.fromTo('.otot-end-img img', { scale: 1.3 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '.otot-end', start: 'top bottom', end: 'bottom bottom', scrub: true } });
-
-  // podium wall
-  ScrollTrigger.batch('.card', { start: 'top 95%', onEnter: els => gsap.from(els, { y: 120, opacity: 0, stagger: .1, duration: 1.5, ease: 'expo.out' }) });
-
-  // start + partners + footer
-  gsap.from('.bibcard', { rotate: -22, y: 90, opacity: 0, duration: .9, ease: 'elastic.out(1, 0.75)', scrollTrigger: { trigger: '.st-media', start: 'top 70%' } });
-  gsap.from('.st-main, .st-small', { clipPath: 'ellipse(100% 0% at 50% 0)', duration: 1.5, ease: 'power2.inOut', stagger: .15, scrollTrigger: { trigger: '.st-media', start: 'top 80%' } });
-  gsap.from('.jersey', { y: 60, rotate: 4, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.jersey', start: 'top 80%' } });
-  gsap.from('.ft-glow', { scaleY: 0, ease: 'none', scrollTrigger: { trigger: '.ft-plate', start: 'top 60%', end: 'bottom bottom', scrub: true } });
-  gsap.from('.ft-cut', { yPercent: 30, ease: 'none', scrollTrigger: { trigger: '.ft-plate', start: 'top bottom', end: 'bottom bottom', scrub: true } });
-  gsap.to('.ft-sig path', { strokeDashoffset: 0, duration: 1.6, ease: 'power2.inOut', scrollTrigger: { trigger: '.ft-plate', start: 'top 50%' } });
-
-  document.fonts.ready.then(() => { highLines(); ScrollTrigger.refresh(); });
-  afterLang = () => { highLines(); ScrollTrigger.refresh(); };
-}
-
-// ---------- loader ----------
-(function loader() {
-  if (reduce) { document.body.classList.add('ready', 'no-loader'); document.body.classList.remove('loading'); return; }
-  const finish = () => { document.body.classList.add('ready'); document.body.classList.remove('loading'); };
-  const minTime = new Promise(r => setTimeout(r, 1300));
-  const loaded = new Promise(r => (document.readyState === 'complete' ? r() : addEventListener('load', r, { once: true })));
-  const cap = new Promise(r => setTimeout(r, 4000));
-  Promise.race([Promise.all([minTime, loaded]), cap]).then(finish);
-})();
-
-const q = new URLSearchParams(location.search).get('lang');
-setLang(q || store('lang') || 'ro');
-motion();
-navTheme();
+let saved = null;
+try { saved = localStorage.getItem('lang'); } catch (e) { /* private window */ }
+setLang(new URLSearchParams(location.search).get('lang') || saved || 'ro');
+drawClimb();
+light();
+addEventListener('load', light);
+new ResizeObserver(() => { drawClimb(); light(); }).observe(climb);
+document.fonts.ready.then(wear);
+// the wheel sets off when the climb comes into view
+new IntersectionObserver((es, io) => { if (es[0].isIntersecting) { io.disconnect(); ride(target(amount())); } }, { threshold: .5 }).observe(climb);
