@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tamás Koréh, ciclist</title>
-<meta name="description" content="Sunt Tamás, am 15 ani și concurez la ciclocros și șosea. Caut firme care să vină cu mine la start.">
+<meta name="description" content="Sunt Tamás, am 15 ani și concurez la ciclocros și șosea.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M3 25 11 18 17 21 29 7' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/mona-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/race.webp" as="image">
-<link rel="stylesheet" href="style.css?v=52">
+<link rel="preload" href="assets/img/shoulder.webp" as="image">
+<link rel="stylesheet" href="style.css?v=54">
 </head>
 <body>
 <header class="bar">
@@ -19,25 +19,23 @@
     <button data-lang="hu" aria-pressed="false">HU</button>
     <button data-lang="en" aria-pressed="false">EN</button>
   </div>
-  <nav>
-    <a href="#firme" data-t="navFirms">Pentru firme</a>
-    <a href="#sustine" data-t="navGive">Susține</a>
-  </nav>
 </header>
 
 <main>
   <section class="hero">
-    <img src="assets/img/race.webp" width="1800" height="1201" fetchpriority="high" alt="Tamás în cursă, pe șosea" data-alt="altRace">
     <div class="hero-t">
       <h1 data-t="name">Tamás Koréh</h1>
       <p data-t="intro">Am 15 ani și concurez la ciclocros și șosea.</p>
-      <a class="btn light" href="#sustine" data-t="navGive">Susține</a>
     </div>
+    <img src="assets/img/shoulder.webp" width="1080" height="1338" fetchpriority="high" alt="Tamás la ciclocros, cu bicicleta pe umăr" data-alt="altShoulder">
   </section>
 
-  <p class="line" data-t="story">Pedalez serios de cinci ani. Fiecare cursă începe cu o taxă de înscriere și un drum cu mașina.</p>
+  <p class="line" data-t="story">Pedalez serios de cinci ani. În 2026 am concurat pentru România la ciclocros și pe șosea.</p>
 
-  <img class="full" src="assets/img/mud.webp" width="1440" height="959" loading="lazy" alt="Roata din față prin noroi, la ciclocros" data-alt="altMud">
+  <div class="pair even">
+    <img src="assets/img/romania.webp" width="1080" height="810" loading="lazy" alt="Tamás în tricoul României, înainte de start" data-alt="altRomania">
+    <img src="assets/img/balkan.webp" width="1080" height="810" loading="lazy" alt="Tamás pe podiumul Campionatului Balcanic, al doilea din stânga" data-alt="altBalkan">
+  </div>
 
   <section class="wins">
     <table>
@@ -50,6 +48,7 @@
     </blockquote>
   </section>
 
+  <img class="full" src="assets/img/race.webp" width="1800" height="1201" loading="lazy" alt="Tamás în cursă, pe șosea" data-alt="altRace">
   <div class="pair">
     <img src="assets/img/cross.webp" width="1240" height="1860" loading="lazy" alt="Tamás la ciclocros, prin pădure" data-alt="altCross">
     <img src="assets/img/climb.webp" width="1800" height="1200" loading="lazy" alt="Tamás în față, urmat de un alt ciclist" data-alt="altClimb">
@@ -64,41 +63,16 @@
     <div class="strip" id="strip" tabindex="0" role="group" aria-labelledby="pod-h"></div>
   </section>
 
-  <section class="give" id="sustine">
-    <div>
-      <h2 data-t="giveH">Ajută-mă să ajung la start</h2>
-      <p data-t="giveP">Banii merg pe înscrieri, drum și piese.</p>
-    </div>
-    <form id="give">
-      <fieldset>
-        <legend class="sr" data-t="pick">Alege suma</legend>
-        <label><input type="radio" name="amt" value="50"><span>50</span></label>
-        <label><input type="radio" name="amt" value="100" checked><span>100</span></label>
-        <label><input type="radio" name="amt" value="250"><span>250</span></label>
-        <label><input type="radio" name="amt" value="500"><span>500</span></label>
-      </fieldset>
-      <p id="buys" aria-live="polite">Plinul până la cursă</p>
-      <label class="other"><span data-t="other">Altă sumă, în lei</span><input type="number" id="other" min="10" step="1" inputmode="numeric"></label>
-      <button class="btn" type="submit" id="go">Susține cu 100 lei</button>
-      <div class="bank" id="bank" hidden tabindex="-1"></div>
-    </form>
-  </section>
-
-  <section class="firms" id="firme">
+  <div class="pair flip">
+    <img src="assets/img/euro.webp" width="1079" height="721" loading="lazy" alt="Lotul României la Campionatul European de la Vatra Dornei" data-alt="altEuro">
     <img src="assets/img/before.webp" width="1300" height="1684" loading="lazy" alt="Tamás înainte de start, cu casca pe cap" data-alt="altMe">
-    <div>
-      <h2 data-t="firmH">Locul de pe piept e liber</h2>
-      <p data-t="firmP">Caut firme care să vină cu mine la start în 2027, cu numele pe tricou.</p>
-      <a class="btn light" id="firm-go" hidden data-t="firmBtn">Scrie-ne</a>
-    </div>
-  </section>
+  </div>
 </main>
 
 <footer class="end">
   <p data-t="made">Pagină făcută de fratele meu.</p>
-  <p data-t="credit">Fotografii: Linia20, A Pedal Forward, Performance Training Systems și familia.</p>
-  <p data-t="note">Ce acoperă fiecare sumă e orientativ.</p>
+  <p data-t="credit">Fotografii: Linia20, Federația Română de Ciclism, Traian Olinici, A Pedal Forward, Performance Training Systems și familia.</p>
 </footer>
-<script src="app.js?v=52"></script>
+<script src="app.js?v=54"></script>
 </body>
 </html>
