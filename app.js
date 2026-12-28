@@ -14,6 +14,8 @@ const T = {
     quote: '„După ce am reluat colaborarea, reușește deja să bifeze prima victorie a sezonului.”', quoteBy: 'József Attila Málnási, antrenorul meu, 27 decembrie 2026',
     altCross: 'Tamás la ciclocros, prin pădure',
     balkan: 'Campionatul Balcanic de ciclocros, 2026', altShoulder: 'Tamás la ciclocros, cu bicicleta pe umăr', altRomania: 'Tamás în tricoul României, înainte de start', altBalkan: 'Tamás pe podiumul Campionatului Balcanic, al doilea din stânga', altEuro: 'Lotul României la Campionatul European de la Vatra Dornei',
+    powerH: 'Putere, 2026', powerCols: ['Durată', 'Wați', 'W/kg', 'Când'],
+    power: [['10 s', '928', '17,2', '27 iul.'], ['30 s', '711', '12,5', '26 dec.'], ['1 min', '473', '8,8', '1 aug.'], ['5 min', '349', '6,5', '20 sept., Brașov'], ['20 min', '307', '5,7', '3 oct.']],
   },
   hu: {
     title: 'Koréh Tamás, kerékpáros',
@@ -30,6 +32,8 @@ const T = {
     quote: '„Miután újra együtt dolgozunk, máris megszerezte a szezon első győzelmét.”', quoteBy: 'Málnási József Attila, az edzőm, 2026. december 27.',
     altCross: 'Tamás cyclocrosson, az erdőben',
     balkan: 'Cyclocross Balkán-bajnokság, 2026', altShoulder: 'Tamás cyclocrosson, vállán a kerékpárral', altRomania: 'Tamás a román válogatott mezében, a rajt előtt', altBalkan: 'Tamás a Balkán-bajnokság dobogóján, balról a második', altEuro: 'A román csapat a Vatra Dornei-i Európa-bajnokságon',
+    powerH: 'Teljesítmény, 2026', powerCols: ['Idő', 'Watt', 'W/kg', 'Mikor'],
+    power: [['10 mp', '928', '17,2', 'júl. 27.'], ['30 mp', '711', '12,5', 'dec. 26.'], ['1 perc', '473', '8,8', 'aug. 1.'], ['5 perc', '349', '6,5', 'szept. 20., Brassó'], ['20 perc', '307', '5,7', 'okt. 3.']],
   },
   en: {
     title: 'Tamás Koréh, cyclist',
@@ -46,6 +50,8 @@ const T = {
     quote: '“Since we started working together again, he has already taken his first win of the season.”', quoteBy: 'József Attila Málnási, my coach, 27 December 2026',
     altCross: 'Tamás riding cyclocross through the woods',
     balkan: 'Balkan Cyclocross Championships, 2026', altShoulder: 'Tamás at a cyclocross race, bike on his shoulder', altRomania: 'Tamás in the Romania jersey before the start', altBalkan: 'Tamás on the Balkan Championships podium, second from left', altEuro: 'The Romanian team at the European Championships in Vatra Dornei',
+    powerH: 'Power, 2026', powerCols: ['Time', 'Watts', 'W/kg', 'When'],
+    power: [['10 s', '928', '17.2', '27 Jul'], ['30 s', '711', '12.5', '26 Dec'], ['1 min', '473', '8.8', '1 Aug'], ['5 min', '349', '6.5', '20 Sep, Brașov'], ['20 min', '307', '5.7', '3 Oct']],
   },
 };
 
@@ -66,7 +72,10 @@ function setLang(l, save) {
   document.title = t().title;
   $$('[data-t]').forEach(el => { el.textContent = t()[el.dataset.t]; });
   $$('[data-alt]').forEach(el => { el.alt = t()[el.dataset.alt]; });
-  $('#wins').innerHTML = t().wins.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
+  const rows = (list, tag = 'td') => list.map(r => `<tr>${r.map(c => `<${tag}>${c}</${tag}>`).join('')}</tr>`).join('');
+  $('#wins').innerHTML = rows(t().wins);
+  $('#power-head').innerHTML = rows([t().powerCols], 'th');
+  $('#power').innerHTML = rows(t().power);
   figs.forEach((f, i) => { f.lastChild.textContent = f.firstChild.alt = t().pods[i]; });
   $$('.langs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   if (save) try { localStorage.setItem('lang', lang); } catch (e) { /* private window */ }
