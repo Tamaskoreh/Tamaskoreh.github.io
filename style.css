@@ -34,8 +34,9 @@ h2, .line { font-size: clamp(1.9rem, 3.4vw, 3.2rem); }
 .wins .power td:nth-child(2) { font-weight: 600; }
 .wins .power td:last-child { font-weight: 400; }
 .wins .power thead th:last-child { padding-right: 0; text-align: right; }
-#autumn th { border-top: 1px solid #000; padding-top: 2rem; font-weight: 600; }
-.wins blockquote { grid-column: 1 / -1; max-width: 46rem; }
+#autumn th, #max th { border-top: 1px solid #000; padding-top: 2rem; font-weight: 600; }
+.wins .power { grid-area: 1 / 2 / span 2; }
+.wins blockquote { align-self: end; }
 .wins blockquote p { font-size: clamp(1.4rem, 2.1vw, 2rem); line-height: 1.3; letter-spacing: -.015em; text-wrap: balance; }
 .wins blockquote footer { margin-top: 1rem; font-size: 1rem; }
 
@@ -69,6 +70,7 @@ h2, .line { font-size: clamp(1.9rem, 3.4vw, 3.2rem); }
   .hero-t { align-self: auto; padding-block: 1.4rem 0; }
   .full { aspect-ratio: 1; object-fit: cover; object-position: 51% 50%; }
   .wins, .pair, .pair.flip, .pair.even { grid-template-columns: minmax(0, 1fr); }
+  .wins .power { grid-area: auto; }
   .wins td { padding-right: .7rem; }
   .wins td:last-child { white-space: normal; }
 }

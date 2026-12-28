@@ -15,6 +15,7 @@ const T = {
     altCross: 'Tamás la ciclocros, prin pădure',
     balkan: 'Campionatul Balcanic de ciclocros, 2026', altShoulder: 'Tamás la ciclocros, cu bicicleta pe umăr', altRomania: 'Tamás în tricoul României, înainte de start', altBalkan: 'Tamás pe podiumul Campionatului Balcanic, al doilea din stânga', altEuro: 'Lotul României la Campionatul European de la Vatra Dornei',
     powerH: 'Putere, 2026', powerCols: ['Durată', 'Wați', 'W/kg', 'Când'],
+    maxH: 'Maxim estimat', max: [['15 s', '925', '16,2', ''], ['30 s', '770', '13,5', ''], ['1 min', '540', '9,5', ''], ['3 min', '400', '7,0', ''], ['5 min', '375', '6,6', ''], ['10 min', '340', '6,0', ''], ['20 min', '320', '5,6', '']],
     autumnH: 'Septembrie și octombrie', autumn: [['15 s', '833', '15,4', '16 sept.'], ['30 s', '612', '11,3', '3 sept.'], ['1 min', '444', '7,9', '7 oct.']],
     power: [['10 s', '928', '17,2', '27 iul.'], ['15 s', '833', '15,4', '16 sept.'], ['30 s', '711', '12,5', '26 dec.'], ['1 min', '473', '8,8', '1 aug.'], ['5 min', '349', '6,5', '20 sept., Brașov'], ['20 min', '307', '5,7', '3 oct.']],
   },
@@ -34,6 +35,7 @@ const T = {
     altCross: 'Tamás cyclocrosson, az erdőben',
     balkan: 'Cyclocross Balkán-bajnokság, 2026', altShoulder: 'Tamás cyclocrosson, vállán a kerékpárral', altRomania: 'Tamás a román válogatott mezében, a rajt előtt', altBalkan: 'Tamás a Balkán-bajnokság dobogóján, balról a második', altEuro: 'A román csapat a Vatra Dornei-i Európa-bajnokságon',
     powerH: 'Teljesítmény, 2026', powerCols: ['Idő', 'Watt', 'W/kg', 'Mikor'],
+    maxH: 'Becsült maximum', max: [['15 mp', '925', '16,2', ''], ['30 mp', '770', '13,5', ''], ['1 perc', '540', '9,5', ''], ['3 perc', '400', '7,0', ''], ['5 perc', '375', '6,6', ''], ['10 perc', '340', '6,0', ''], ['20 perc', '320', '5,6', '']],
     autumnH: 'Szeptember és október', autumn: [['15 mp', '833', '15,4', 'szept. 16.'], ['30 mp', '612', '11,3', 'szept. 3.'], ['1 perc', '444', '7,9', 'okt. 7.']],
     power: [['10 mp', '928', '17,2', 'júl. 27.'], ['15 mp', '833', '15,4', 'szept. 16.'], ['30 mp', '711', '12,5', 'dec. 26.'], ['1 perc', '473', '8,8', 'aug. 1.'], ['5 perc', '349', '6,5', 'szept. 20., Brassó'], ['20 perc', '307', '5,7', 'okt. 3.']],
   },
@@ -53,6 +55,7 @@ const T = {
     altCross: 'Tamás riding cyclocross through the woods',
     balkan: 'Balkan Cyclocross Championships, 2026', altShoulder: 'Tamás at a cyclocross race, bike on his shoulder', altRomania: 'Tamás in the Romania jersey before the start', altBalkan: 'Tamás on the Balkan Championships podium, second from left', altEuro: 'The Romanian team at the European Championships in Vatra Dornei',
     powerH: 'Power, 2026', powerCols: ['Time', 'Watts', 'W/kg', 'When'],
+    maxH: 'Estimated maximum', max: [['15 s', '925', '16.2', ''], ['30 s', '770', '13.5', ''], ['1 min', '540', '9.5', ''], ['3 min', '400', '7.0', ''], ['5 min', '375', '6.6', ''], ['10 min', '340', '6.0', ''], ['20 min', '320', '5.6', '']],
     autumnH: 'September and October', autumn: [['15 s', '833', '15.4', '16 Sep'], ['30 s', '612', '11.3', '3 Sep'], ['1 min', '444', '7.9', '7 Oct']],
     power: [['10 s', '928', '17.2', '27 Jul'], ['15 s', '833', '15.4', '16 Sep'], ['30 s', '711', '12.5', '26 Dec'], ['1 min', '473', '8.8', '1 Aug'], ['5 min', '349', '6.5', '20 Sep, Brașov'], ['20 min', '307', '5.7', '3 Oct']],
   },
@@ -79,7 +82,9 @@ function setLang(l, save) {
   $('#wins').innerHTML = rows(t().wins);
   $('#power-head').innerHTML = rows([t().powerCols], 'th');
   $('#power').innerHTML = rows(t().power);
-  $('#autumn').innerHTML = `<tr><th colspan="4" scope="rowgroup">${t().autumnH}</th></tr>` + rows(t().autumn);
+  const group = (title, list) => `<tr><th colspan="4" scope="rowgroup">${title}</th></tr>` + rows(list);
+  $('#autumn').innerHTML = group(t().autumnH, t().autumn);
+  $('#max').innerHTML = group(t().maxH, t().max);
   figs.forEach((f, i) => { f.lastChild.textContent = f.firstChild.alt = t().pods[i]; });
   $$('.langs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   if (save) try { localStorage.setItem('lang', lang); } catch (e) { /* private window */ }
