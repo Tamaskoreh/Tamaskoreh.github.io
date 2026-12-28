@@ -33,7 +33,8 @@ h2, .line { font-size: clamp(1.9rem, 3.4vw, 3.2rem); }
 .wins th { padding: 0 1rem .5rem 0; text-align: left; font-weight: 400; }
 .wins .power td:nth-child(2) { font-weight: 600; }
 .wins .power td:last-child { font-weight: 400; }
-.wins .power th:last-child { padding-right: 0; text-align: right; }
+.wins .power thead th:last-child { padding-right: 0; text-align: right; }
+#autumn th { border-top: 1px solid #000; padding-top: 2rem; font-weight: 600; }
 .wins blockquote { grid-column: 1 / -1; max-width: 46rem; }
 .wins blockquote p { font-size: clamp(1.4rem, 2.1vw, 2rem); line-height: 1.3; letter-spacing: -.015em; text-wrap: balance; }
 .wins blockquote footer { margin-top: 1rem; font-size: 1rem; }
