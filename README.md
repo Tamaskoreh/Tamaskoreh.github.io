@@ -13,16 +13,15 @@ Ca s-o vezi local: `python3 -m http.server` în folderul ăsta, apoi deschizi ht
   100 = plinul până la cursă, 250 = o pereche de cauciucuri, 500 = un weekend de concurs.
 - Legendele podiumurilor (`pods`) sunt citite de pe panourile din poze.
 
-Din 28 dec 2026 pagina e refăcută minimalist, pe taupe (`--taupe` în `style.css`), cu un singur font
-(Mona Sans) și fără biblioteci. Suma se alege pe un profil de etapă, pe care urcă o roată.
-Versiunea veche e la tagul git `v-lando`.
+Din 28 dec 2026 pagina e alb-negru, dusă de pozele de cursă, cu un singur font (Mona Sans) și fără biblioteci.
+Versiunile vechi sunt la tagurile git `v-lando` și `v-taupe`.
 
 ## Plata
 
 Totul se schimbă din `CONFIG`, la începutul lui `app.js`:
 - `payLink`: linkul de Ko-fi. Cât timp nu e pus niciun link de plată, butonul deschide datele pentru transfer bancar.
 - `bank`: titularul contului, IBAN-ul și banca.
-- `sponsorEmail`: adresa pe care scriu firmele. Cât timp e goală, butonul „Vreau locul ăsta” nu apare.
+- `sponsorEmail`: adresa pe care scriu firmele. Cât timp e goală, butonul „Scrie-ne” nu apare.
 
 ## Fotografii
 

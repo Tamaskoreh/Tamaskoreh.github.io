@@ -6,11 +6,11 @@
 <title>Tamás Koréh, ciclist</title>
 <meta name="description" content="Sunt Tamás, am 15 ani și concurez la ciclocros și șosea. Caut firme care să vină cu mine la start.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#b0a295">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b0a295'/%3E%3Cpath d='M3 25 11 18 17 21 29 7' fill='none' stroke='%23231d19' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M3 25 11 18 17 21 29 7' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/mona-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/portrait.webp" as="image">
-<link rel="stylesheet" href="style.css?v=41">
+<link rel="preload" href="assets/img/race.webp" as="image">
+<link rel="stylesheet" href="style.css?v=50">
 </head>
 <body>
 <header class="bar">
@@ -27,22 +27,21 @@
 
 <main>
   <section class="hero">
-    <h1><span data-t="first">Tamás</span> <span data-t="last">Koréh</span></h1>
-    <img class="me" src="assets/img/portrait.webp" width="1100" height="1425" alt="Tamás înainte de start, cu casca pe cap" data-alt="altMe">
-    <div class="intro">
-      <p data-t="intro">Am 15 ani și concurez la ciclocros și șosea. Caut firme care să vină cu mine la start.</p>
-      <a class="btn" href="#sustine" data-t="cta">Susține sezonul 2027</a>
+    <img src="assets/img/race.webp" width="1800" height="1201" fetchpriority="high" alt="Tamás în cursă, pe șosea" data-alt="altRace">
+    <div class="hero-t">
+      <h1 data-t="name">Tamás Koréh</h1>
+      <p data-t="intro">Am 15 ani și concurez la ciclocros și șosea.</p>
+      <a class="btn light" href="#sustine" data-t="navGive">Susține</a>
     </div>
   </section>
 
-  <section class="story">
-    <figure class="ride"><img src="assets/img/track.webp" width="800" height="1200" loading="lazy" alt="Tamás pe bicicleta de șosea, în tricou albastru" data-alt="altRide"></figure>
-    <div class="words">
-      <p class="big" data-t="story1">Pedalez serios de cinci ani. Iarna e ciclocros, vara e șosea.</p>
-      <p data-t="story2">Fiecare cursă începe la fel: o taxă de înscriere și un drum cu mașina.</p>
-    </div>
-    <figure class="dirt"><img src="assets/img/mtb.webp" width="1080" height="718" loading="lazy" alt="Tamás pe o coborâre în pădure" data-alt="altDirt"></figure>
-  </section>
+  <p class="line" data-t="story">Pedalez serios de cinci ani. Fiecare cursă începe cu o taxă de înscriere și un drum cu mașina.</p>
+
+  <img class="full" src="assets/img/climb.webp" width="1800" height="1200" loading="lazy" alt="Tamás în față, urmat de un alt ciclist" data-alt="altClimb">
+  <div class="pair">
+    <img src="assets/img/olimpia.webp" width="1200" height="1799" loading="lazy" alt="Tamás pe bicicleta de șosea, în tricou albastru" data-alt="altRide">
+    <img src="assets/img/mtb.webp" width="1080" height="718" loading="lazy" alt="Tamás pe o coborâre în pădure" data-alt="altDirt">
+  </div>
 
   <section class="podiums" aria-labelledby="pod-h">
     <h2 id="pod-h" data-t="podH">Podiumuri, din telefonul lui tata</h2>
@@ -50,48 +49,32 @@
   </section>
 
   <section class="give" id="sustine">
+    <div>
+      <h2 data-t="giveH">Ajută-mă să ajung la start</h2>
+      <p data-t="giveP">Banii merg pe înscrieri, drum și piese.</p>
+    </div>
     <form id="give">
-      <div class="give-top">
-        <h2 data-t="giveH">Cât urci cu mine?</h2>
-        <p data-t="giveP">Banii merg pe înscrieri, drum și piese.</p>
-      </div>
-      <fieldset class="climb" id="climb">
+      <fieldset>
         <legend class="sr" data-t="pick">Alege suma</legend>
-        <svg aria-hidden="true"><path class="hill"/><path class="road"/><path class="done"/>
-          <g class="wheel"><g class="spin"><circle r="17"/><path d="M0-17V17M-17 0H17M-12-12 12 12M12-12-12 12"/><circle class="hub" r="2.5"/></g></g></svg>
         <label><input type="radio" name="amt" value="50"><span>50</span></label>
         <label><input type="radio" name="amt" value="100" checked><span>100</span></label>
         <label><input type="radio" name="amt" value="250"><span>250</span></label>
         <label><input type="radio" name="amt" value="500"><span>500</span></label>
       </fieldset>
-      <div class="give-end">
-        <p class="buys" id="buys" aria-live="polite">Plinul până la cursă</p>
-        <label class="other"><span data-t="other">Altă sumă, în lei</span><input type="number" id="other" min="10" step="1" inputmode="numeric"></label>
-        <button class="btn light" type="submit" id="go">Susține cu 100 lei</button>
-      </div>
+      <p id="buys" aria-live="polite">Plinul până la cursă</p>
+      <label class="other"><span data-t="other">Altă sumă, în lei</span><input type="number" id="other" min="10" step="1" inputmode="numeric"></label>
+      <button class="btn" type="submit" id="go">Susține cu 100 lei</button>
       <div class="bank" id="bank" hidden tabindex="-1"></div>
     </form>
   </section>
 
   <section class="firms" id="firme">
-    <div class="firms-t">
+    <img src="assets/img/before.webp" width="1300" height="1684" loading="lazy" alt="Tamás înainte de start, cu casca pe cap" data-alt="altMe">
+    <div>
       <h2 data-t="firmH">Locul de pe piept e liber</h2>
-      <p data-t="firmP">Firma ta poate fi pe tricoul meu la fiecare start din 2027. Scrie numele, ca să vezi cum arată.</p>
-      <label class="name"><span data-t="firmL">Numele firmei</span><input id="firm" type="text" maxlength="22" autocomplete="organization"></label>
-      <a class="btn" id="firm-go" hidden data-t="firmBtn">Vreau locul ăsta</a>
+      <p data-t="firmP">Caut firme care să vină cu mine la start în 2027, cu numele pe tricou.</p>
+      <a class="btn light" id="firm-go" hidden data-t="firmBtn">Scrie-ne</a>
     </div>
-    <svg class="jersey" viewBox="0 0 400 430" role="img" aria-labelledby="chest">
-      <defs><clipPath id="b"><path d="M138 28Q200 58 262 28L332 52 394 138 334 178 312 152 314 404Q200 424 86 404L88 152 66 178 6 138 68 52Z"/></clipPath></defs>
-      <g clip-path="url(#b)">
-        <rect width="400" height="430" fill="#0f5563"/>
-        <path d="M68 52 6 138 66 178 88 152 104 40ZM332 52 394 138 334 178 312 152 296 40Z" fill="#f1ece6"/>
-        <rect y="318" width="400" height="112" fill="#4b2432"/>
-        <path d="M200 44V424" stroke="#231d19" stroke-opacity=".45" stroke-width="1.5"/>
-      </g>
-      <path d="M138 28Q200 76 262 28" fill="none" stroke="#4b2432" stroke-width="7"/>
-      <rect x="104" y="150" width="192" height="72" fill="#0f5563"/>
-      <text id="chest" x="200" y="200" text-anchor="middle">FIRMA TA</text>
-    </svg>
   </section>
 </main>
 
@@ -100,6 +83,6 @@
   <p data-t="credit">Fotografii: Linia20 și familia.</p>
   <p data-t="note">Ce acoperă fiecare sumă e orientativ.</p>
 </footer>
-<script src="app.js?v=41"></script>
+<script src="app.js?v=50"></script>
 </body>
 </html>
